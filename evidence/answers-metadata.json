@@ -1,0 +1,3814 @@
+{
+  "location": "s3://hw6-lakehouse/warehouse/hw7/answers",
+  "table-uuid": "6d6da6e9-bf0e-48b3-9cef-fbca11e9f4cf",
+  "last-updated-ms": 1797017118453,
+  "last-column-id": 5,
+  "schemas": [
+    {
+      "type": "struct",
+      "fields": [
+        {
+          "id": 1,
+          "name": "vacancy_id",
+          "type": "long",
+          "required": false
+        },
+        {
+          "id": 2,
+          "name": "grade",
+          "type": "string",
+          "required": false
+        },
+        {
+          "id": 3,
+          "name": "work_format",
+          "type": "string",
+          "required": false
+        },
+        {
+          "id": 4,
+          "name": "model",
+          "type": "string",
+          "required": false
+        },
+        {
+          "id": 5,
+          "name": "answered_at",
+          "type": "string",
+          "required": false
+        }
+      ],
+      "schema-id": 0,
+      "identifier-field-ids": []
+    }
+  ],
+  "current-schema-id": 0,
+  "partition-specs": [
+    {
+      "spec-id": 0,
+      "fields": []
+    }
+  ],
+  "default-spec-id": 0,
+  "last-partition-id": 999,
+  "properties": {},
+  "current-snapshot-id": 8586556718377828277,
+  "snapshots": [
+    {
+      "snapshot-id": 2437347072306024024,
+      "sequence-number": 1,
+      "timestamp-ms": 1797016117352,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2437347072306024024-0-159a09dd-ccc7-4c98-8648-6b53404769b9.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "1",
+        "total-delete-files": "0",
+        "total-records": "1",
+        "total-files-size": "2205",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 973717296560618543,
+      "parent-snapshot-id": 2437347072306024024,
+      "sequence-number": 2,
+      "timestamp-ms": 1797016119343,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-973717296560618543-0-361c23ce-a24b-404f-a3db-9a5ab75a98c8.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "2",
+        "total-delete-files": "0",
+        "total-records": "2",
+        "total-files-size": "4410",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1027071441906309095,
+      "parent-snapshot-id": 973717296560618543,
+      "sequence-number": 3,
+      "timestamp-ms": 1797016121623,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1027071441906309095-0-42427a6d-7398-4d20-975f-5faf3e2a0498.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "3",
+        "total-delete-files": "0",
+        "total-records": "3",
+        "total-files-size": "6615",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8346453997594188225,
+      "parent-snapshot-id": 1027071441906309095,
+      "sequence-number": 4,
+      "timestamp-ms": 1797016133886,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8346453997594188225-0-1a5bf3cd-7f62-4e37-a63d-39e32f8f6495.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "4",
+        "total-delete-files": "0",
+        "total-records": "4",
+        "total-files-size": "8820",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7113223272764052843,
+      "parent-snapshot-id": 8346453997594188225,
+      "sequence-number": 5,
+      "timestamp-ms": 1797016141488,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7113223272764052843-0-f8ab7f8a-9099-4c7c-b6f2-00ac830d7f0a.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "5",
+        "total-delete-files": "0",
+        "total-records": "5",
+        "total-files-size": "11025",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4026426714899964482,
+      "parent-snapshot-id": 7113223272764052843,
+      "sequence-number": 6,
+      "timestamp-ms": 1797016143641,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4026426714899964482-0-a728e428-6305-453b-bcf7-dffce5674ab6.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "6",
+        "total-delete-files": "0",
+        "total-records": "6",
+        "total-files-size": "13230",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7777328953573900000,
+      "parent-snapshot-id": 4026426714899964482,
+      "sequence-number": 7,
+      "timestamp-ms": 1797016148584,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7777328953573900000-0-067612dd-1914-40d8-9156-d68aba99dc0f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "7",
+        "total-delete-files": "0",
+        "total-records": "7",
+        "total-files-size": "15435",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7096501882703999792,
+      "parent-snapshot-id": 7777328953573900000,
+      "sequence-number": 8,
+      "timestamp-ms": 1797016161784,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7096501882703999792-0-55db3fff-c037-4e63-ace6-a9f7c2bbb77f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "8",
+        "total-delete-files": "0",
+        "total-records": "8",
+        "total-files-size": "17640",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7906706855854476623,
+      "parent-snapshot-id": 7096501882703999792,
+      "sequence-number": 9,
+      "timestamp-ms": 1797016163940,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7906706855854476623-0-82e40595-4d3c-4fce-b856-1262b7c410ce.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "9",
+        "total-delete-files": "0",
+        "total-records": "9",
+        "total-files-size": "19845",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1527394744784748379,
+      "parent-snapshot-id": 7906706855854476623,
+      "sequence-number": 10,
+      "timestamp-ms": 1797016165884,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1527394744784748379-0-011d59c6-ef6f-43e6-aeef-1052834d7a45.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2245",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "10",
+        "total-delete-files": "0",
+        "total-records": "10",
+        "total-files-size": "22090",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3837499801624290959,
+      "parent-snapshot-id": 1527394744784748379,
+      "sequence-number": 11,
+      "timestamp-ms": 1797016181157,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3837499801624290959-0-1fb33b50-a7b2-4e48-b057-0e03f809e24d.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "11",
+        "total-delete-files": "0",
+        "total-records": "11",
+        "total-files-size": "24295",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4594240311842039336,
+      "parent-snapshot-id": 3837499801624290959,
+      "sequence-number": 12,
+      "timestamp-ms": 1797016183278,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4594240311842039336-0-d1b6bafd-5b1b-469e-9ab8-ff1253265946.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "12",
+        "total-delete-files": "0",
+        "total-records": "12",
+        "total-files-size": "26520",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4199483664852268726,
+      "parent-snapshot-id": 4594240311842039336,
+      "sequence-number": 13,
+      "timestamp-ms": 1797016204419,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4199483664852268726-0-04a6cf85-e95c-4292-9c7a-8c3e1ffd39f6.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "13",
+        "total-delete-files": "0",
+        "total-records": "13",
+        "total-files-size": "28725",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7187377569304337597,
+      "parent-snapshot-id": 4199483664852268726,
+      "sequence-number": 14,
+      "timestamp-ms": 1797016206515,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7187377569304337597-0-a3175345-1cce-43d2-8d38-f5bad83d06f4.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "14",
+        "total-delete-files": "0",
+        "total-records": "14",
+        "total-files-size": "30930",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6621066896436638978,
+      "parent-snapshot-id": 7187377569304337597,
+      "sequence-number": 15,
+      "timestamp-ms": 1797016219059,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6621066896436638978-0-7b24d729-84c2-43a2-a85c-45a55c0490e4.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "15",
+        "total-delete-files": "0",
+        "total-records": "15",
+        "total-files-size": "33135",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7299566661493481577,
+      "parent-snapshot-id": 6621066896436638978,
+      "sequence-number": 16,
+      "timestamp-ms": 1797016227144,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7299566661493481577-0-30ff4fef-b1fc-44bf-9dcb-9af07b0cab86.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "16",
+        "total-delete-files": "0",
+        "total-records": "16",
+        "total-files-size": "35340",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8805458502749838247,
+      "parent-snapshot-id": 7299566661493481577,
+      "sequence-number": 17,
+      "timestamp-ms": 1797016229106,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8805458502749838247-0-d1ebd111-13db-4b9f-8d56-ced36b7c7c21.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "17",
+        "total-delete-files": "0",
+        "total-records": "17",
+        "total-files-size": "37545",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1139420976513485812,
+      "parent-snapshot-id": 8805458502749838247,
+      "sequence-number": 18,
+      "timestamp-ms": 1797016231044,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1139420976513485812-0-45124760-e2b6-447e-a88e-7e87363bdf8e.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "18",
+        "total-delete-files": "0",
+        "total-records": "18",
+        "total-files-size": "39770",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1657060722183511935,
+      "parent-snapshot-id": 1139420976513485812,
+      "sequence-number": 19,
+      "timestamp-ms": 1797016236228,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1657060722183511935-0-3805c848-ce90-4f87-b968-07c669f84e0e.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "19",
+        "total-delete-files": "0",
+        "total-records": "19",
+        "total-files-size": "41975",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 421750584718573121,
+      "parent-snapshot-id": 1657060722183511935,
+      "sequence-number": 20,
+      "timestamp-ms": 1797016249368,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-421750584718573121-0-9d63c20d-31f9-4af4-898d-82270a730767.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "20",
+        "total-delete-files": "0",
+        "total-records": "20",
+        "total-files-size": "44180",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3885272287348889186,
+      "parent-snapshot-id": 421750584718573121,
+      "sequence-number": 21,
+      "timestamp-ms": 1797016251291,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3885272287348889186-0-8d71048b-dd0b-4ebc-955d-88d970bc740b.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "21",
+        "total-delete-files": "0",
+        "total-records": "21",
+        "total-files-size": "46385",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1902927177423993320,
+      "parent-snapshot-id": 3885272287348889186,
+      "sequence-number": 22,
+      "timestamp-ms": 1797016253542,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1902927177423993320-0-8caf677c-9031-418e-bbf6-5e3c1503edaf.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2233",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "22",
+        "total-delete-files": "0",
+        "total-records": "23",
+        "total-files-size": "48618",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4280050371908235202,
+      "parent-snapshot-id": 1902927177423993320,
+      "sequence-number": 23,
+      "timestamp-ms": 1797016255591,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4280050371908235202-0-3c00218c-319a-4c25-8436-538e4117c160.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "23",
+        "total-delete-files": "0",
+        "total-records": "24",
+        "total-files-size": "50823",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5403742241121138193,
+      "parent-snapshot-id": 4280050371908235202,
+      "sequence-number": 24,
+      "timestamp-ms": 1797016273855,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5403742241121138193-0-863eda87-a56c-4a41-a7a9-152b709a39c2.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "24",
+        "total-delete-files": "0",
+        "total-records": "25",
+        "total-files-size": "53028",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3241767464233334535,
+      "parent-snapshot-id": 5403742241121138193,
+      "sequence-number": 25,
+      "timestamp-ms": 1797016276069,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3241767464233334535-0-0eda5ab5-0330-458b-904f-996aa7a8d242.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "25",
+        "total-delete-files": "0",
+        "total-records": "26",
+        "total-files-size": "55233",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8599963337730644137,
+      "parent-snapshot-id": 3241767464233334535,
+      "sequence-number": 26,
+      "timestamp-ms": 1797016284722,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8599963337730644137-0-0f4a9e54-9d9d-43be-a55e-02bf468ffbc0.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "26",
+        "total-delete-files": "0",
+        "total-records": "27",
+        "total-files-size": "57438",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6006555408524544191,
+      "parent-snapshot-id": 8599963337730644137,
+      "sequence-number": 27,
+      "timestamp-ms": 1797016290418,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6006555408524544191-0-2207c384-366c-4f93-a3ac-48b8695cad57.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "27",
+        "total-delete-files": "0",
+        "total-records": "28",
+        "total-files-size": "59643",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4635671109291234727,
+      "parent-snapshot-id": 6006555408524544191,
+      "sequence-number": 28,
+      "timestamp-ms": 1797016292366,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4635671109291234727-0-5cc751d2-d174-4a3e-b125-701fe0db7cbe.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2269",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "28",
+        "total-delete-files": "0",
+        "total-records": "30",
+        "total-files-size": "61912",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6863296851021934793,
+      "parent-snapshot-id": 4635671109291234727,
+      "sequence-number": 29,
+      "timestamp-ms": 1797016295409,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6863296851021934793-0-5bc165d2-a2a8-40d4-8726-6661e02d2389.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "29",
+        "total-delete-files": "0",
+        "total-records": "31",
+        "total-files-size": "64137",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3741065494535213568,
+      "parent-snapshot-id": 6863296851021934793,
+      "sequence-number": 30,
+      "timestamp-ms": 1797016302259,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3741065494535213568-0-268b3e17-5c66-434a-9948-f3a1160aa919.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "30",
+        "total-delete-files": "0",
+        "total-records": "32",
+        "total-files-size": "66342",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6000231799450605306,
+      "parent-snapshot-id": 3741065494535213568,
+      "sequence-number": 31,
+      "timestamp-ms": 1797016309868,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6000231799450605306-0-6a8aa38a-5bd4-4d54-942e-604bc0568570.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "31",
+        "total-delete-files": "0",
+        "total-records": "33",
+        "total-files-size": "68547",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7360697282446370529,
+      "parent-snapshot-id": 6000231799450605306,
+      "sequence-number": 32,
+      "timestamp-ms": 1797016311974,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7360697282446370529-0-50c038c4-943b-4a7a-b5ef-ec831cea9c12.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2244",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "32",
+        "total-delete-files": "0",
+        "total-records": "35",
+        "total-files-size": "70791",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2141393212383877408,
+      "parent-snapshot-id": 7360697282446370529,
+      "sequence-number": 33,
+      "timestamp-ms": 1797016325258,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2141393212383877408-0-40e61326-cedb-4a07-990b-d91615d640ca.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "33",
+        "total-delete-files": "0",
+        "total-records": "36",
+        "total-files-size": "72996",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 9072398377442064232,
+      "parent-snapshot-id": 2141393212383877408,
+      "sequence-number": 34,
+      "timestamp-ms": 1797016327289,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-9072398377442064232-0-0d9715c1-3cc7-4948-9c38-cb4d5543a8e3.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "34",
+        "total-delete-files": "0",
+        "total-records": "37",
+        "total-files-size": "75221",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8340691149534740384,
+      "parent-snapshot-id": 9072398377442064232,
+      "sequence-number": 35,
+      "timestamp-ms": 1797016329214,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8340691149534740384-0-606108a9-a354-440b-b691-8a2ec9e15e62.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2233",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "35",
+        "total-delete-files": "0",
+        "total-records": "39",
+        "total-files-size": "77454",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2507002720294597160,
+      "parent-snapshot-id": 8340691149534740384,
+      "sequence-number": 36,
+      "timestamp-ms": 1797016342287,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2507002720294597160-0-7a032c15-3c2c-406e-b181-dbe8ff5978f8.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "36",
+        "total-delete-files": "0",
+        "total-records": "40",
+        "total-files-size": "79659",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 355534231551918047,
+      "parent-snapshot-id": 2507002720294597160,
+      "sequence-number": 37,
+      "timestamp-ms": 1797016349524,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-355534231551918047-0-55d96c84-5bfa-47f1-8d53-9c5c8781d9cd.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "37",
+        "total-delete-files": "0",
+        "total-records": "41",
+        "total-files-size": "81864",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7305700297484353773,
+      "parent-snapshot-id": 355534231551918047,
+      "sequence-number": 38,
+      "timestamp-ms": 1797016351890,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7305700297484353773-0-1d6ab025-e7e7-4909-8a41-4057027c3125.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "38",
+        "total-delete-files": "0",
+        "total-records": "42",
+        "total-files-size": "84069",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1793131548183546751,
+      "parent-snapshot-id": 7305700297484353773,
+      "sequence-number": 39,
+      "timestamp-ms": 1797016355646,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1793131548183546751-0-3031bea1-b93a-4d91-9918-7add2221809f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "39",
+        "total-delete-files": "0",
+        "total-records": "43",
+        "total-files-size": "86274",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3238526367408434254,
+      "parent-snapshot-id": 1793131548183546751,
+      "sequence-number": 40,
+      "timestamp-ms": 1797016368947,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3238526367408434254-0-4042079f-7f7a-46d0-8694-8e033f88fc7f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "40",
+        "total-delete-files": "0",
+        "total-records": "44",
+        "total-files-size": "88499",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4434454451058256421,
+      "parent-snapshot-id": 3238526367408434254,
+      "sequence-number": 41,
+      "timestamp-ms": 1797016370965,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4434454451058256421-0-88360e98-56c6-4195-a7ff-afcb03396e51.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "41",
+        "total-delete-files": "0",
+        "total-records": "45",
+        "total-files-size": "90704",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5808628260560054529,
+      "parent-snapshot-id": 4434454451058256421,
+      "sequence-number": 42,
+      "timestamp-ms": 1797016377509,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5808628260560054529-0-6da3b549-7304-468a-821d-80e0ad61e585.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "42",
+        "total-delete-files": "0",
+        "total-records": "46",
+        "total-files-size": "92909",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1654806829083444355,
+      "parent-snapshot-id": 5808628260560054529,
+      "sequence-number": 43,
+      "timestamp-ms": 1797016383139,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1654806829083444355-0-768d68a3-5982-4d6f-a487-2bc8d412ea11.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "43",
+        "total-delete-files": "0",
+        "total-records": "47",
+        "total-files-size": "95114",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1984628351871241705,
+      "parent-snapshot-id": 1654806829083444355,
+      "sequence-number": 44,
+      "timestamp-ms": 1797016385210,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1984628351871241705-0-b61f54fc-d8bc-4753-8cfb-b76fd2ea6ee5.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "44",
+        "total-delete-files": "0",
+        "total-records": "48",
+        "total-files-size": "97319",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6255347573378401802,
+      "parent-snapshot-id": 1984628351871241705,
+      "sequence-number": 45,
+      "timestamp-ms": 1797016387152,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6255347573378401802-0-a06a9a8f-ba3f-4b13-a7bf-0a4fb24e6f4a.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "45",
+        "total-delete-files": "0",
+        "total-records": "49",
+        "total-files-size": "99524",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3642375696703178659,
+      "parent-snapshot-id": 6255347573378401802,
+      "sequence-number": 46,
+      "timestamp-ms": 1797016399942,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3642375696703178659-0-b78d8f0b-445b-4f00-bae9-4ee416557c92.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "46",
+        "total-delete-files": "0",
+        "total-records": "50",
+        "total-files-size": "101749",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7505327093734112119,
+      "parent-snapshot-id": 3642375696703178659,
+      "sequence-number": 47,
+      "timestamp-ms": 1797016402155,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7505327093734112119-0-54c2dd9c-b8b4-4630-9ccc-61eddf6d6a01.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "47",
+        "total-delete-files": "0",
+        "total-records": "51",
+        "total-files-size": "103954",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4711310142904473911,
+      "parent-snapshot-id": 7505327093734112119,
+      "sequence-number": 48,
+      "timestamp-ms": 1797016406004,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4711310142904473911-0-4ac31c4f-be1e-42b5-9fd1-d0573935294c.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "48",
+        "total-delete-files": "0",
+        "total-records": "52",
+        "total-files-size": "106159",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6036945395152109254,
+      "parent-snapshot-id": 4711310142904473911,
+      "sequence-number": 49,
+      "timestamp-ms": 1797016420213,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6036945395152109254-0-95c9bb13-cf8f-4eec-b3e1-def5af6126ab.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "49",
+        "total-delete-files": "0",
+        "total-records": "53",
+        "total-files-size": "108364",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8749711009768224522,
+      "parent-snapshot-id": 6036945395152109254,
+      "sequence-number": 50,
+      "timestamp-ms": 1797016422385,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8749711009768224522-0-cf3bff1b-8b2c-41d0-8775-2d254ffce94a.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "50",
+        "total-delete-files": "0",
+        "total-records": "54",
+        "total-files-size": "110589",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6699090798431059058,
+      "parent-snapshot-id": 8749711009768224522,
+      "sequence-number": 51,
+      "timestamp-ms": 1797016442219,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6699090798431059058-0-fbbc8213-2e9f-4373-a161-edfed91b23bb.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "51",
+        "total-delete-files": "0",
+        "total-records": "55",
+        "total-files-size": "112794",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 135539635884127382,
+      "parent-snapshot-id": 6699090798431059058,
+      "sequence-number": 52,
+      "timestamp-ms": 1797016444441,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-135539635884127382-0-46555b7f-c021-4c4f-a081-a619f75d7ce6.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2233",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "52",
+        "total-delete-files": "0",
+        "total-records": "57",
+        "total-files-size": "115027",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4411207921533656122,
+      "parent-snapshot-id": 135539635884127382,
+      "sequence-number": 53,
+      "timestamp-ms": 1797016450467,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4411207921533656122-0-a6a6a1b3-82b7-453a-84b0-b577d1ef06e2.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "53",
+        "total-delete-files": "0",
+        "total-records": "58",
+        "total-files-size": "117232",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8553002990806266506,
+      "parent-snapshot-id": 4411207921533656122,
+      "sequence-number": 54,
+      "timestamp-ms": 1797016457656,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8553002990806266506-0-6a976298-540d-4a75-a0d0-f3490a8ef2a0.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "54",
+        "total-delete-files": "0",
+        "total-records": "59",
+        "total-files-size": "119437",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7010383790780554519,
+      "parent-snapshot-id": 8553002990806266506,
+      "sequence-number": 55,
+      "timestamp-ms": 1797016459789,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7010383790780554519-0-e55bf67e-c9e5-4170-aa29-6a1f749acf65.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "55",
+        "total-delete-files": "0",
+        "total-records": "60",
+        "total-files-size": "121642",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4910209000573997153,
+      "parent-snapshot-id": 7010383790780554519,
+      "sequence-number": 56,
+      "timestamp-ms": 1797016461922,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4910209000573997153-0-e9558a9e-33a7-4704-ba0a-4514a7f49c2d.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2195",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "56",
+        "total-delete-files": "0",
+        "total-records": "61",
+        "total-files-size": "123837",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8245282113879776396,
+      "parent-snapshot-id": 4910209000573997153,
+      "sequence-number": 57,
+      "timestamp-ms": 1797016478657,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8245282113879776396-0-409a194a-a807-4699-9909-e8336bfab417.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "57",
+        "total-delete-files": "0",
+        "total-records": "62",
+        "total-files-size": "126042",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 652987021440835863,
+      "parent-snapshot-id": 8245282113879776396,
+      "sequence-number": 58,
+      "timestamp-ms": 1797016480951,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-652987021440835863-0-a0207f53-fe5c-4cdb-9cd9-b0b3f3bf91c7.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "58",
+        "total-delete-files": "0",
+        "total-records": "63",
+        "total-files-size": "128247",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3514918018174693720,
+      "parent-snapshot-id": 652987021440835863,
+      "sequence-number": 59,
+      "timestamp-ms": 1797016499201,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3514918018174693720-0-273cff4b-f0c5-49c5-992d-ec2c03b81bfc.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "59",
+        "total-delete-files": "0",
+        "total-records": "64",
+        "total-files-size": "130452",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2644230744122920209,
+      "parent-snapshot-id": 3514918018174693720,
+      "sequence-number": 60,
+      "timestamp-ms": 1797016501264,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2644230744122920209-0-1e287c8b-a454-403c-b3b7-6ee642b8d85e.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "60",
+        "total-delete-files": "0",
+        "total-records": "65",
+        "total-files-size": "132657",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7655532578810499680,
+      "parent-snapshot-id": 2644230744122920209,
+      "sequence-number": 61,
+      "timestamp-ms": 1797016504302,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7655532578810499680-0-550fc2a8-5894-400d-96ac-4346da837270.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "61",
+        "total-delete-files": "0",
+        "total-records": "66",
+        "total-files-size": "134862",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 42073773594603881,
+      "parent-snapshot-id": 7655532578810499680,
+      "sequence-number": 62,
+      "timestamp-ms": 1797016524587,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-42073773594603881-0-45833f65-790b-448f-8b36-0ede30607555.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "62",
+        "total-delete-files": "0",
+        "total-records": "67",
+        "total-files-size": "137087",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6177609542618947808,
+      "parent-snapshot-id": 42073773594603881,
+      "sequence-number": 63,
+      "timestamp-ms": 1797016526679,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6177609542618947808-0-f776231d-ca30-4aa7-8532-a869f741e63d.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "63",
+        "total-delete-files": "0",
+        "total-records": "68",
+        "total-files-size": "139292",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2787857534270977625,
+      "parent-snapshot-id": 6177609542618947808,
+      "sequence-number": 64,
+      "timestamp-ms": 1797016532337,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2787857534270977625-0-aaeb5889-9ef3-40ef-ba73-8ac5cf38647c.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "64",
+        "total-delete-files": "0",
+        "total-records": "69",
+        "total-files-size": "141497",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5199035235662275830,
+      "parent-snapshot-id": 2787857534270977625,
+      "sequence-number": 65,
+      "timestamp-ms": 1797016544656,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5199035235662275830-0-a4a00b7a-9d57-4773-8897-77f1708fe8e7.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "65",
+        "total-delete-files": "0",
+        "total-records": "70",
+        "total-files-size": "143702",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7442332008467580269,
+      "parent-snapshot-id": 5199035235662275830,
+      "sequence-number": 66,
+      "timestamp-ms": 1797016546747,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7442332008467580269-0-f34fe361-d639-4294-a523-0c4d5d42b664.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "66",
+        "total-delete-files": "0",
+        "total-records": "71",
+        "total-files-size": "145907",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7067179609318835555,
+      "parent-snapshot-id": 7442332008467580269,
+      "sequence-number": 67,
+      "timestamp-ms": 1797016553141,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7067179609318835555-0-0d2b1397-7ade-4d54-bdb6-6b2aaec8b593.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "67",
+        "total-delete-files": "0",
+        "total-records": "72",
+        "total-files-size": "148112",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5797135148698610493,
+      "parent-snapshot-id": 7067179609318835555,
+      "sequence-number": 68,
+      "timestamp-ms": 1797016561097,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5797135148698610493-0-cdddbb86-a873-40e2-8954-d15c0731edfc.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "68",
+        "total-delete-files": "0",
+        "total-records": "73",
+        "total-files-size": "150317",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 278834987284430758,
+      "parent-snapshot-id": 5797135148698610493,
+      "sequence-number": 69,
+      "timestamp-ms": 1797016563129,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-278834987284430758-0-1cd83593-9b34-4c31-af05-62690694a6d4.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "69",
+        "total-delete-files": "0",
+        "total-records": "74",
+        "total-files-size": "152522",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2470905893460690129,
+      "parent-snapshot-id": 278834987284430758,
+      "sequence-number": 70,
+      "timestamp-ms": 1797016569471,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2470905893460690129-0-f813248e-e83e-432b-b4ab-d1a05cafd42e.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "70",
+        "total-delete-files": "0",
+        "total-records": "75",
+        "total-files-size": "154727",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 9133930031950950945,
+      "parent-snapshot-id": 2470905893460690129,
+      "sequence-number": 71,
+      "timestamp-ms": 1797016693536,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-9133930031950950945-0-cd6f4eb5-b471-42ea-bb4f-80fe97c18c36.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "71",
+        "total-delete-files": "0",
+        "total-records": "76",
+        "total-files-size": "156932",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4749156176747824912,
+      "parent-snapshot-id": 9133930031950950945,
+      "sequence-number": 72,
+      "timestamp-ms": 1797016695548,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4749156176747824912-0-39ca4bf6-f8cc-4a40-a45c-c8755e941f18.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "72",
+        "total-delete-files": "0",
+        "total-records": "77",
+        "total-files-size": "159137",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6991718352780927797,
+      "parent-snapshot-id": 4749156176747824912,
+      "sequence-number": 73,
+      "timestamp-ms": 1797016697648,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6991718352780927797-0-432fc3d7-35c0-4e1b-95e4-0eec29684721.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2243",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "73",
+        "total-delete-files": "0",
+        "total-records": "79",
+        "total-files-size": "161380",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3735902282918315821,
+      "parent-snapshot-id": 6991718352780927797,
+      "sequence-number": 74,
+      "timestamp-ms": 1797016703935,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3735902282918315821-0-e83bb971-88d0-41d9-95f1-f4f6b3790910.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "74",
+        "total-delete-files": "0",
+        "total-records": "80",
+        "total-files-size": "163585",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5515554347552370807,
+      "parent-snapshot-id": 3735902282918315821,
+      "sequence-number": 75,
+      "timestamp-ms": 1797016718039,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5515554347552370807-0-0e8e7615-5971-45db-8a8e-aa76139e6660.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "75",
+        "total-delete-files": "0",
+        "total-records": "81",
+        "total-files-size": "165790",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 9119554979413835481,
+      "parent-snapshot-id": 5515554347552370807,
+      "sequence-number": 76,
+      "timestamp-ms": 1797016723150,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-9119554979413835481-0-dd2890b1-a8d8-45c7-8487-9657ec56b114.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "76",
+        "total-delete-files": "0",
+        "total-records": "82",
+        "total-files-size": "167995",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5183369851672719221,
+      "parent-snapshot-id": 9119554979413835481,
+      "sequence-number": 77,
+      "timestamp-ms": 1797016725233,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5183369851672719221-0-0dd5eb24-3aeb-473b-8308-b9e7fea9f692.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "77",
+        "total-delete-files": "0",
+        "total-records": "83",
+        "total-files-size": "170200",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2075843415783512347,
+      "parent-snapshot-id": 5183369851672719221,
+      "sequence-number": 78,
+      "timestamp-ms": 1797016727275,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2075843415783512347-0-ae5d6877-c9b3-45de-b420-a3e4b9d03601.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2257",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "78",
+        "total-delete-files": "0",
+        "total-records": "85",
+        "total-files-size": "172457",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8854583153447386913,
+      "parent-snapshot-id": 2075843415783512347,
+      "sequence-number": 79,
+      "timestamp-ms": 1797016735617,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8854583153447386913-0-60f35aef-4b3e-47f6-9167-01ab81ad07cf.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "79",
+        "total-delete-files": "0",
+        "total-records": "86",
+        "total-files-size": "174662",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4536476579782798891,
+      "parent-snapshot-id": 8854583153447386913,
+      "sequence-number": 80,
+      "timestamp-ms": 1797016742758,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4536476579782798891-0-5a93c8f1-0f51-4ea3-b5df-581772699559.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "80",
+        "total-delete-files": "0",
+        "total-records": "87",
+        "total-files-size": "176867",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6042684729456998930,
+      "parent-snapshot-id": 4536476579782798891,
+      "sequence-number": 81,
+      "timestamp-ms": 1797016744927,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6042684729456998930-0-0dd2cbb6-6a2b-40fd-ae4d-aa3b5c06b539.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2241",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "81",
+        "total-delete-files": "0",
+        "total-records": "89",
+        "total-files-size": "179108",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 871533052288282462,
+      "parent-snapshot-id": 6042684729456998930,
+      "sequence-number": 82,
+      "timestamp-ms": 1797016749346,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-871533052288282462-0-9f916c9b-07ba-4e07-b986-74e3d6cd4476.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "82",
+        "total-delete-files": "0",
+        "total-records": "90",
+        "total-files-size": "181313",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3476222408199644752,
+      "parent-snapshot-id": 871533052288282462,
+      "sequence-number": 83,
+      "timestamp-ms": 1797016759779,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3476222408199644752-0-b36ffbcc-05d5-4f28-9d6a-4c75e81c1ebd.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "83",
+        "total-delete-files": "0",
+        "total-records": "91",
+        "total-files-size": "183518",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6719696410796958375,
+      "parent-snapshot-id": 3476222408199644752,
+      "sequence-number": 84,
+      "timestamp-ms": 1797016762073,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6719696410796958375-0-9ba63bad-dbe8-469e-b345-9e15629b2c2d.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "84",
+        "total-delete-files": "0",
+        "total-records": "92",
+        "total-files-size": "185723",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 450250709497482660,
+      "parent-snapshot-id": 6719696410796958375,
+      "sequence-number": 85,
+      "timestamp-ms": 1797016766601,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-450250709497482660-0-5b5ac0c3-b6c4-4320-b6cc-0281f16eb84a.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "85",
+        "total-delete-files": "0",
+        "total-records": "93",
+        "total-files-size": "187928",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2341583767958479648,
+      "parent-snapshot-id": 450250709497482660,
+      "sequence-number": 86,
+      "timestamp-ms": 1797016777136,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2341583767958479648-0-aebe0f92-7d7e-4c67-87a4-7858fb364093.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "86",
+        "total-delete-files": "0",
+        "total-records": "94",
+        "total-files-size": "190133",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4299598386678750966,
+      "parent-snapshot-id": 2341583767958479648,
+      "sequence-number": 87,
+      "timestamp-ms": 1797016779308,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4299598386678750966-0-29ca8dac-c6e1-4782-9523-f150ddc52b68.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "87",
+        "total-delete-files": "0",
+        "total-records": "95",
+        "total-files-size": "192338",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4660773713108930745,
+      "parent-snapshot-id": 4299598386678750966,
+      "sequence-number": 88,
+      "timestamp-ms": 1797016781248,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4660773713108930745-0-edc2f790-987b-4e4f-bb33-6d339c22decf.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "88",
+        "total-delete-files": "0",
+        "total-records": "96",
+        "total-files-size": "194543",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1159712954873393709,
+      "parent-snapshot-id": 4660773713108930745,
+      "sequence-number": 89,
+      "timestamp-ms": 1797016796911,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1159712954873393709-0-5fbba196-977e-4a2f-bbaf-8e6e1df335b1.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "89",
+        "total-delete-files": "0",
+        "total-records": "97",
+        "total-files-size": "196748",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6246159321179535811,
+      "parent-snapshot-id": 1159712954873393709,
+      "sequence-number": 90,
+      "timestamp-ms": 1797016798985,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6246159321179535811-0-5b549045-ee9e-454d-a418-26218891a2e5.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "90",
+        "total-delete-files": "0",
+        "total-records": "98",
+        "total-files-size": "198953",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6811487127686979223,
+      "parent-snapshot-id": 6246159321179535811,
+      "sequence-number": 91,
+      "timestamp-ms": 1797016811545,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6811487127686979223-0-687c121f-154f-448e-8252-89c772cda084.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "91",
+        "total-delete-files": "0",
+        "total-records": "99",
+        "total-files-size": "201158",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1186997951868383420,
+      "parent-snapshot-id": 6811487127686979223,
+      "sequence-number": 92,
+      "timestamp-ms": 1797016819016,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1186997951868383420-0-72fbe49f-28f0-4394-9ef2-3ef480622981.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "92",
+        "total-delete-files": "0",
+        "total-records": "100",
+        "total-files-size": "203363",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4395205893321931080,
+      "parent-snapshot-id": 1186997951868383420,
+      "sequence-number": 93,
+      "timestamp-ms": 1797016821212,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4395205893321931080-0-9c3eca1f-5a4e-4036-a53f-244ce2751f33.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "93",
+        "total-delete-files": "0",
+        "total-records": "101",
+        "total-files-size": "205568",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4107418313705541140,
+      "parent-snapshot-id": 4395205893321931080,
+      "sequence-number": 94,
+      "timestamp-ms": 1797016823167,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4107418313705541140-0-3591873d-f71e-4d79-8df4-3df168085b90.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "94",
+        "total-delete-files": "0",
+        "total-records": "102",
+        "total-files-size": "207773",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2188941699342498685,
+      "parent-snapshot-id": 4107418313705541140,
+      "sequence-number": 95,
+      "timestamp-ms": 1797016828517,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2188941699342498685-0-dbcc3f9d-52e5-4ef2-9768-3acc549cc869.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "95",
+        "total-delete-files": "0",
+        "total-records": "103",
+        "total-files-size": "209978",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4632704208572275722,
+      "parent-snapshot-id": 2188941699342498685,
+      "sequence-number": 96,
+      "timestamp-ms": 1797016841731,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4632704208572275722-0-4dd3f91b-a934-4176-9c67-3beab2330faf.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "96",
+        "total-delete-files": "0",
+        "total-records": "104",
+        "total-files-size": "212183",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2102920948029803245,
+      "parent-snapshot-id": 4632704208572275722,
+      "sequence-number": 97,
+      "timestamp-ms": 1797016843926,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2102920948029803245-0-d1c45c22-e37c-4579-b1b6-1378a5981677.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "97",
+        "total-delete-files": "0",
+        "total-records": "105",
+        "total-files-size": "214388",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6970334234842598227,
+      "parent-snapshot-id": 2102920948029803245,
+      "sequence-number": 98,
+      "timestamp-ms": 1797016846025,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6970334234842598227-0-4735ba13-8f3f-4fca-a023-103681f89c52.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "98",
+        "total-delete-files": "0",
+        "total-records": "106",
+        "total-files-size": "216593",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 7563331799852866242,
+      "parent-snapshot-id": 6970334234842598227,
+      "sequence-number": 99,
+      "timestamp-ms": 1797016862428,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-7563331799852866242-0-877118aa-235f-4412-87ea-dcbf73c91d80.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "99",
+        "total-delete-files": "0",
+        "total-records": "107",
+        "total-files-size": "218798",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6557334093126924457,
+      "parent-snapshot-id": 7563331799852866242,
+      "sequence-number": 100,
+      "timestamp-ms": 1797016864625,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6557334093126924457-0-73870375-ea52-462c-b56f-b187e28b98e3.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "100",
+        "total-delete-files": "0",
+        "total-records": "108",
+        "total-files-size": "221003",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3659255579325218815,
+      "parent-snapshot-id": 6557334093126924457,
+      "sequence-number": 101,
+      "timestamp-ms": 1797016868637,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3659255579325218815-0-33636253-38b4-4fbf-b533-67493ac0a223.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "101",
+        "total-delete-files": "0",
+        "total-records": "109",
+        "total-files-size": "223208",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4916731693558856338,
+      "parent-snapshot-id": 3659255579325218815,
+      "sequence-number": 102,
+      "timestamp-ms": 1797016883089,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4916731693558856338-0-25f92be2-aef6-44e6-bbd4-689792139282.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "102",
+        "total-delete-files": "0",
+        "total-records": "110",
+        "total-files-size": "225413",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2454796348998191960,
+      "parent-snapshot-id": 4916731693558856338,
+      "sequence-number": 103,
+      "timestamp-ms": 1797016885275,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2454796348998191960-0-657e02c8-55bb-41a9-9c6f-5b2fa160c202.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "103",
+        "total-delete-files": "0",
+        "total-records": "111",
+        "total-files-size": "227638",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 9016980721128203680,
+      "parent-snapshot-id": 2454796348998191960,
+      "sequence-number": 104,
+      "timestamp-ms": 1797016900969,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-9016980721128203680-0-c887539f-f3cb-4c06-bdcf-c78f691da231.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "104",
+        "total-delete-files": "0",
+        "total-records": "112",
+        "total-files-size": "229863",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6482069656761485451,
+      "parent-snapshot-id": 9016980721128203680,
+      "sequence-number": 105,
+      "timestamp-ms": 1797016903241,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6482069656761485451-0-a929c783-55cb-498c-a54a-0f5d0ce53c5f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "105",
+        "total-delete-files": "0",
+        "total-records": "113",
+        "total-files-size": "232068",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5343052192044469447,
+      "parent-snapshot-id": 6482069656761485451,
+      "sequence-number": 106,
+      "timestamp-ms": 1797016905362,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5343052192044469447-0-8eac5938-9a23-4386-a06b-eda1d6e883c8.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2257",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "106",
+        "total-delete-files": "0",
+        "total-records": "115",
+        "total-files-size": "234325",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5563082315968943158,
+      "parent-snapshot-id": 5343052192044469447,
+      "sequence-number": 107,
+      "timestamp-ms": 1797016917619,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5563082315968943158-0-7e35fffb-e41a-4e82-b4c4-6680a6c7a86c.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "107",
+        "total-delete-files": "0",
+        "total-records": "116",
+        "total-files-size": "236530",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1541993846022318530,
+      "parent-snapshot-id": 5563082315968943158,
+      "sequence-number": 108,
+      "timestamp-ms": 1797016924891,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1541993846022318530-0-0bd4d142-37b9-4127-866d-04896ade5ba1.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "108",
+        "total-delete-files": "0",
+        "total-records": "117",
+        "total-files-size": "238735",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2067086759156319297,
+      "parent-snapshot-id": 1541993846022318530,
+      "sequence-number": 109,
+      "timestamp-ms": 1797016927239,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2067086759156319297-0-bd3a3393-b3e3-4624-aa01-afd823ea3959.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "109",
+        "total-delete-files": "0",
+        "total-records": "118",
+        "total-files-size": "240940",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8824292003913261173,
+      "parent-snapshot-id": 2067086759156319297,
+      "sequence-number": 110,
+      "timestamp-ms": 1797016941646,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8824292003913261173-0-e23e5a5b-63d5-4c93-bacd-69d7d1e7f3d7.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "110",
+        "total-delete-files": "0",
+        "total-records": "119",
+        "total-files-size": "243165",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1999416783402847219,
+      "parent-snapshot-id": 8824292003913261173,
+      "sequence-number": 111,
+      "timestamp-ms": 1797016943876,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1999416783402847219-0-07ff9d8a-86a1-4634-803c-8e181ccfc359.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "111",
+        "total-delete-files": "0",
+        "total-records": "120",
+        "total-files-size": "245390",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 5890602923902383866,
+      "parent-snapshot-id": 1999416783402847219,
+      "sequence-number": 112,
+      "timestamp-ms": 1797016945963,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-5890602923902383866-0-308cc576-5821-49c7-9c2e-acea7d3a8893.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "112",
+        "total-delete-files": "0",
+        "total-records": "121",
+        "total-files-size": "247595",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2100764249302103063,
+      "parent-snapshot-id": 5890602923902383866,
+      "sequence-number": 113,
+      "timestamp-ms": 1797016960230,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2100764249302103063-0-d08a768d-1781-4608-86c7-bdae54877807.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "113",
+        "total-delete-files": "0",
+        "total-records": "122",
+        "total-files-size": "249800",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4363432498371266000,
+      "parent-snapshot-id": 2100764249302103063,
+      "sequence-number": 114,
+      "timestamp-ms": 1797016962480,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4363432498371266000-0-de5457c9-22d8-4d5b-b0f7-df6fcd72618e.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "114",
+        "total-delete-files": "0",
+        "total-records": "123",
+        "total-files-size": "252005",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1633326651908163715,
+      "parent-snapshot-id": 4363432498371266000,
+      "sequence-number": 115,
+      "timestamp-ms": 1797016964710,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1633326651908163715-0-3d5f93fe-7b13-4679-a9c5-c2f4ecadd23b.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "115",
+        "total-delete-files": "0",
+        "total-records": "124",
+        "total-files-size": "254210",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8065842026517249002,
+      "parent-snapshot-id": 1633326651908163715,
+      "sequence-number": 116,
+      "timestamp-ms": 1797016968429,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8065842026517249002-0-2e8b492b-64c4-470c-aa34-f323d15db03f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "116",
+        "total-delete-files": "0",
+        "total-records": "125",
+        "total-files-size": "256415",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2985557003023381522,
+      "parent-snapshot-id": 8065842026517249002,
+      "sequence-number": 117,
+      "timestamp-ms": 1797016981647,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2985557003023381522-0-df62a5dc-9334-4349-bccc-af9235ca1c8f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "117",
+        "total-delete-files": "0",
+        "total-records": "126",
+        "total-files-size": "258620",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6665352583465250081,
+      "parent-snapshot-id": 2985557003023381522,
+      "sequence-number": 118,
+      "timestamp-ms": 1797016984043,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6665352583465250081-0-2044759c-e9df-4d7d-bf20-23de0407cd36.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2233",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "118",
+        "total-delete-files": "0",
+        "total-records": "128",
+        "total-files-size": "260853",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 1615891690773177546,
+      "parent-snapshot-id": 6665352583465250081,
+      "sequence-number": 119,
+      "timestamp-ms": 1797016986113,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-1615891690773177546-0-d2253027-91c0-4458-9a7c-54a6200d859d.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "119",
+        "total-delete-files": "0",
+        "total-records": "129",
+        "total-files-size": "263058",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2447001276585077677,
+      "parent-snapshot-id": 1615891690773177546,
+      "sequence-number": 120,
+      "timestamp-ms": 1797016994045,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2447001276585077677-0-68d2efeb-4914-432f-b765-d199da794015.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "120",
+        "total-delete-files": "0",
+        "total-records": "130",
+        "total-files-size": "265263",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2103813421258592774,
+      "parent-snapshot-id": 2447001276585077677,
+      "sequence-number": 121,
+      "timestamp-ms": 1797017003128,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2103813421258592774-0-1fe91f57-220d-40eb-8a0d-959c4251a88b.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "121",
+        "total-delete-files": "0",
+        "total-records": "131",
+        "total-files-size": "267468",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 529536408659435062,
+      "parent-snapshot-id": 2103813421258592774,
+      "sequence-number": 122,
+      "timestamp-ms": 1797017013648,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-529536408659435062-0-86de5288-a9cf-4ae8-8a81-df33373d11b3.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "122",
+        "total-delete-files": "0",
+        "total-records": "132",
+        "total-files-size": "269693",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 184649787066315519,
+      "parent-snapshot-id": 529536408659435062,
+      "sequence-number": 123,
+      "timestamp-ms": 1797017020822,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-184649787066315519-0-1c3d6de5-f7f8-4f69-a267-06a1773b6b99.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "123",
+        "total-delete-files": "0",
+        "total-records": "133",
+        "total-files-size": "271918",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3396609525447982834,
+      "parent-snapshot-id": 184649787066315519,
+      "sequence-number": 124,
+      "timestamp-ms": 1797017023045,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3396609525447982834-0-8eb89dab-3fba-4eb4-856a-db357d6210fd.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "124",
+        "total-delete-files": "0",
+        "total-records": "134",
+        "total-files-size": "274123",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3514421177291755083,
+      "parent-snapshot-id": 3396609525447982834,
+      "sequence-number": 125,
+      "timestamp-ms": 1797017025216,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3514421177291755083-0-22c49123-2567-44b4-8604-c58688b7f5c7.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "125",
+        "total-delete-files": "0",
+        "total-records": "135",
+        "total-files-size": "276328",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6127939773969051777,
+      "parent-snapshot-id": 3514421177291755083,
+      "sequence-number": 126,
+      "timestamp-ms": 1797017031304,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6127939773969051777-0-7ef785a8-3166-4424-bfa6-fd3f21cdf30f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "126",
+        "total-delete-files": "0",
+        "total-records": "136",
+        "total-files-size": "278533",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 67303221116109134,
+      "parent-snapshot-id": 6127939773969051777,
+      "sequence-number": 127,
+      "timestamp-ms": 1797017038296,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-67303221116109134-0-f813f93e-abff-4d4e-a76b-fa31237c981a.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "127",
+        "total-delete-files": "0",
+        "total-records": "137",
+        "total-files-size": "280758",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2649231038151256783,
+      "parent-snapshot-id": 67303221116109134,
+      "sequence-number": 128,
+      "timestamp-ms": 1797017040379,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2649231038151256783-0-bb6dd329-297e-4d2c-b0a6-9ed88153edfd.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "128",
+        "total-delete-files": "0",
+        "total-records": "138",
+        "total-files-size": "282963",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6112389900546340840,
+      "parent-snapshot-id": 2649231038151256783,
+      "sequence-number": 129,
+      "timestamp-ms": 1797017048065,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-6112389900546340840-0-d503d889-d081-4937-bf88-80b0058a3b33.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "129",
+        "total-delete-files": "0",
+        "total-records": "139",
+        "total-files-size": "285188",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3157184185615170868,
+      "parent-snapshot-id": 6112389900546340840,
+      "sequence-number": 130,
+      "timestamp-ms": 1797017060342,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3157184185615170868-0-1ac50889-c8fc-401f-a223-69f56b885d3f.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "130",
+        "total-delete-files": "0",
+        "total-records": "140",
+        "total-files-size": "287393",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8807891856161843088,
+      "parent-snapshot-id": 3157184185615170868,
+      "sequence-number": 131,
+      "timestamp-ms": 1797017062668,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8807891856161843088-0-37133cf4-1189-4646-944a-1a81ad126c2e.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "131",
+        "total-delete-files": "0",
+        "total-records": "141",
+        "total-files-size": "289598",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 297102918062854357,
+      "parent-snapshot-id": 8807891856161843088,
+      "sequence-number": 132,
+      "timestamp-ms": 1797017064744,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-297102918062854357-0-537f8614-7bc1-4f38-80f5-ff955f38ddfc.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2233",
+        "added-data-files": "1",
+        "added-records": "2",
+        "total-data-files": "132",
+        "total-delete-files": "0",
+        "total-records": "143",
+        "total-files-size": "291831",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 869780567634170868,
+      "parent-snapshot-id": 297102918062854357,
+      "sequence-number": 133,
+      "timestamp-ms": 1797017080774,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-869780567634170868-0-dffbe731-3228-4cf1-9603-03da35a2ff3c.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "133",
+        "total-delete-files": "0",
+        "total-records": "144",
+        "total-files-size": "294036",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3357963733128029965,
+      "parent-snapshot-id": 869780567634170868,
+      "sequence-number": 134,
+      "timestamp-ms": 1797017083125,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3357963733128029965-0-8ca83028-b59a-485d-9e78-f590e39e4b08.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "134",
+        "total-delete-files": "0",
+        "total-records": "145",
+        "total-files-size": "296241",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 405799919791739623,
+      "parent-snapshot-id": 3357963733128029965,
+      "sequence-number": 135,
+      "timestamp-ms": 1797017085361,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-405799919791739623-0-c5c1d82e-5a5a-4096-859f-2d8abb5afa31.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "135",
+        "total-delete-files": "0",
+        "total-records": "146",
+        "total-files-size": "298446",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 4792925698720278408,
+      "parent-snapshot-id": 405799919791739623,
+      "sequence-number": 136,
+      "timestamp-ms": 1797017100296,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-4792925698720278408-0-2a02daea-a16d-4d87-8c61-94c19e150799.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2225",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "136",
+        "total-delete-files": "0",
+        "total-records": "147",
+        "total-files-size": "300671",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3381877597151351940,
+      "parent-snapshot-id": 4792925698720278408,
+      "sequence-number": 137,
+      "timestamp-ms": 1797017102602,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-3381877597151351940-0-2d77acb1-9e78-49b2-b741-057b2f623ee4.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "137",
+        "total-delete-files": "0",
+        "total-records": "148",
+        "total-files-size": "302876",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 2598839964544910230,
+      "parent-snapshot-id": 3381877597151351940,
+      "sequence-number": 138,
+      "timestamp-ms": 1797017110707,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-2598839964544910230-0-5e29b0d7-d09e-452c-9e26-cccac1727689.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "138",
+        "total-delete-files": "0",
+        "total-records": "149",
+        "total-files-size": "305081",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8586556718377828277,
+      "parent-snapshot-id": 2598839964544910230,
+      "sequence-number": 139,
+      "timestamp-ms": 1797017118453,
+      "manifest-list": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/snap-8586556718377828277-0-4e43b5c7-ee70-4e32-a922-26ad3e825b45.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "2205",
+        "added-data-files": "1",
+        "added-records": "1",
+        "total-data-files": "139",
+        "total-delete-files": "0",
+        "total-records": "150",
+        "total-files-size": "307286",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    }
+  ],
+  "snapshot-log": [
+    {
+      "snapshot-id": 2437347072306024024,
+      "timestamp-ms": 1797016117352
+    },
+    {
+      "snapshot-id": 973717296560618543,
+      "timestamp-ms": 1797016119343
+    },
+    {
+      "snapshot-id": 1027071441906309095,
+      "timestamp-ms": 1797016121623
+    },
+    {
+      "snapshot-id": 8346453997594188225,
+      "timestamp-ms": 1797016133886
+    },
+    {
+      "snapshot-id": 7113223272764052843,
+      "timestamp-ms": 1797016141488
+    },
+    {
+      "snapshot-id": 4026426714899964482,
+      "timestamp-ms": 1797016143641
+    },
+    {
+      "snapshot-id": 7777328953573900000,
+      "timestamp-ms": 1797016148584
+    },
+    {
+      "snapshot-id": 7096501882703999792,
+      "timestamp-ms": 1797016161784
+    },
+    {
+      "snapshot-id": 7906706855854476623,
+      "timestamp-ms": 1797016163940
+    },
+    {
+      "snapshot-id": 1527394744784748379,
+      "timestamp-ms": 1797016165884
+    },
+    {
+      "snapshot-id": 3837499801624290959,
+      "timestamp-ms": 1797016181157
+    },
+    {
+      "snapshot-id": 4594240311842039336,
+      "timestamp-ms": 1797016183278
+    },
+    {
+      "snapshot-id": 4199483664852268726,
+      "timestamp-ms": 1797016204419
+    },
+    {
+      "snapshot-id": 7187377569304337597,
+      "timestamp-ms": 1797016206515
+    },
+    {
+      "snapshot-id": 6621066896436638978,
+      "timestamp-ms": 1797016219059
+    },
+    {
+      "snapshot-id": 7299566661493481577,
+      "timestamp-ms": 1797016227144
+    },
+    {
+      "snapshot-id": 8805458502749838247,
+      "timestamp-ms": 1797016229106
+    },
+    {
+      "snapshot-id": 1139420976513485812,
+      "timestamp-ms": 1797016231044
+    },
+    {
+      "snapshot-id": 1657060722183511935,
+      "timestamp-ms": 1797016236228
+    },
+    {
+      "snapshot-id": 421750584718573121,
+      "timestamp-ms": 1797016249368
+    },
+    {
+      "snapshot-id": 3885272287348889186,
+      "timestamp-ms": 1797016251291
+    },
+    {
+      "snapshot-id": 1902927177423993320,
+      "timestamp-ms": 1797016253542
+    },
+    {
+      "snapshot-id": 4280050371908235202,
+      "timestamp-ms": 1797016255591
+    },
+    {
+      "snapshot-id": 5403742241121138193,
+      "timestamp-ms": 1797016273855
+    },
+    {
+      "snapshot-id": 3241767464233334535,
+      "timestamp-ms": 1797016276069
+    },
+    {
+      "snapshot-id": 8599963337730644137,
+      "timestamp-ms": 1797016284722
+    },
+    {
+      "snapshot-id": 6006555408524544191,
+      "timestamp-ms": 1797016290418
+    },
+    {
+      "snapshot-id": 4635671109291234727,
+      "timestamp-ms": 1797016292366
+    },
+    {
+      "snapshot-id": 6863296851021934793,
+      "timestamp-ms": 1797016295409
+    },
+    {
+      "snapshot-id": 3741065494535213568,
+      "timestamp-ms": 1797016302259
+    },
+    {
+      "snapshot-id": 6000231799450605306,
+      "timestamp-ms": 1797016309868
+    },
+    {
+      "snapshot-id": 7360697282446370529,
+      "timestamp-ms": 1797016311974
+    },
+    {
+      "snapshot-id": 2141393212383877408,
+      "timestamp-ms": 1797016325258
+    },
+    {
+      "snapshot-id": 9072398377442064232,
+      "timestamp-ms": 1797016327289
+    },
+    {
+      "snapshot-id": 8340691149534740384,
+      "timestamp-ms": 1797016329214
+    },
+    {
+      "snapshot-id": 2507002720294597160,
+      "timestamp-ms": 1797016342287
+    },
+    {
+      "snapshot-id": 355534231551918047,
+      "timestamp-ms": 1797016349524
+    },
+    {
+      "snapshot-id": 7305700297484353773,
+      "timestamp-ms": 1797016351890
+    },
+    {
+      "snapshot-id": 1793131548183546751,
+      "timestamp-ms": 1797016355646
+    },
+    {
+      "snapshot-id": 3238526367408434254,
+      "timestamp-ms": 1797016368947
+    },
+    {
+      "snapshot-id": 4434454451058256421,
+      "timestamp-ms": 1797016370965
+    },
+    {
+      "snapshot-id": 5808628260560054529,
+      "timestamp-ms": 1797016377509
+    },
+    {
+      "snapshot-id": 1654806829083444355,
+      "timestamp-ms": 1797016383139
+    },
+    {
+      "snapshot-id": 1984628351871241705,
+      "timestamp-ms": 1797016385210
+    },
+    {
+      "snapshot-id": 6255347573378401802,
+      "timestamp-ms": 1797016387152
+    },
+    {
+      "snapshot-id": 3642375696703178659,
+      "timestamp-ms": 1797016399942
+    },
+    {
+      "snapshot-id": 7505327093734112119,
+      "timestamp-ms": 1797016402155
+    },
+    {
+      "snapshot-id": 4711310142904473911,
+      "timestamp-ms": 1797016406004
+    },
+    {
+      "snapshot-id": 6036945395152109254,
+      "timestamp-ms": 1797016420213
+    },
+    {
+      "snapshot-id": 8749711009768224522,
+      "timestamp-ms": 1797016422385
+    },
+    {
+      "snapshot-id": 6699090798431059058,
+      "timestamp-ms": 1797016442219
+    },
+    {
+      "snapshot-id": 135539635884127382,
+      "timestamp-ms": 1797016444441
+    },
+    {
+      "snapshot-id": 4411207921533656122,
+      "timestamp-ms": 1797016450467
+    },
+    {
+      "snapshot-id": 8553002990806266506,
+      "timestamp-ms": 1797016457656
+    },
+    {
+      "snapshot-id": 7010383790780554519,
+      "timestamp-ms": 1797016459789
+    },
+    {
+      "snapshot-id": 4910209000573997153,
+      "timestamp-ms": 1797016461922
+    },
+    {
+      "snapshot-id": 8245282113879776396,
+      "timestamp-ms": 1797016478657
+    },
+    {
+      "snapshot-id": 652987021440835863,
+      "timestamp-ms": 1797016480951
+    },
+    {
+      "snapshot-id": 3514918018174693720,
+      "timestamp-ms": 1797016499201
+    },
+    {
+      "snapshot-id": 2644230744122920209,
+      "timestamp-ms": 1797016501264
+    },
+    {
+      "snapshot-id": 7655532578810499680,
+      "timestamp-ms": 1797016504302
+    },
+    {
+      "snapshot-id": 42073773594603881,
+      "timestamp-ms": 1797016524587
+    },
+    {
+      "snapshot-id": 6177609542618947808,
+      "timestamp-ms": 1797016526679
+    },
+    {
+      "snapshot-id": 2787857534270977625,
+      "timestamp-ms": 1797016532337
+    },
+    {
+      "snapshot-id": 5199035235662275830,
+      "timestamp-ms": 1797016544656
+    },
+    {
+      "snapshot-id": 7442332008467580269,
+      "timestamp-ms": 1797016546747
+    },
+    {
+      "snapshot-id": 7067179609318835555,
+      "timestamp-ms": 1797016553141
+    },
+    {
+      "snapshot-id": 5797135148698610493,
+      "timestamp-ms": 1797016561097
+    },
+    {
+      "snapshot-id": 278834987284430758,
+      "timestamp-ms": 1797016563129
+    },
+    {
+      "snapshot-id": 2470905893460690129,
+      "timestamp-ms": 1797016569471
+    },
+    {
+      "snapshot-id": 9133930031950950945,
+      "timestamp-ms": 1797016693536
+    },
+    {
+      "snapshot-id": 4749156176747824912,
+      "timestamp-ms": 1797016695548
+    },
+    {
+      "snapshot-id": 6991718352780927797,
+      "timestamp-ms": 1797016697648
+    },
+    {
+      "snapshot-id": 3735902282918315821,
+      "timestamp-ms": 1797016703935
+    },
+    {
+      "snapshot-id": 5515554347552370807,
+      "timestamp-ms": 1797016718039
+    },
+    {
+      "snapshot-id": 9119554979413835481,
+      "timestamp-ms": 1797016723150
+    },
+    {
+      "snapshot-id": 5183369851672719221,
+      "timestamp-ms": 1797016725233
+    },
+    {
+      "snapshot-id": 2075843415783512347,
+      "timestamp-ms": 1797016727275
+    },
+    {
+      "snapshot-id": 8854583153447386913,
+      "timestamp-ms": 1797016735617
+    },
+    {
+      "snapshot-id": 4536476579782798891,
+      "timestamp-ms": 1797016742758
+    },
+    {
+      "snapshot-id": 6042684729456998930,
+      "timestamp-ms": 1797016744927
+    },
+    {
+      "snapshot-id": 871533052288282462,
+      "timestamp-ms": 1797016749346
+    },
+    {
+      "snapshot-id": 3476222408199644752,
+      "timestamp-ms": 1797016759779
+    },
+    {
+      "snapshot-id": 6719696410796958375,
+      "timestamp-ms": 1797016762073
+    },
+    {
+      "snapshot-id": 450250709497482660,
+      "timestamp-ms": 1797016766601
+    },
+    {
+      "snapshot-id": 2341583767958479648,
+      "timestamp-ms": 1797016777136
+    },
+    {
+      "snapshot-id": 4299598386678750966,
+      "timestamp-ms": 1797016779308
+    },
+    {
+      "snapshot-id": 4660773713108930745,
+      "timestamp-ms": 1797016781248
+    },
+    {
+      "snapshot-id": 1159712954873393709,
+      "timestamp-ms": 1797016796911
+    },
+    {
+      "snapshot-id": 6246159321179535811,
+      "timestamp-ms": 1797016798985
+    },
+    {
+      "snapshot-id": 6811487127686979223,
+      "timestamp-ms": 1797016811545
+    },
+    {
+      "snapshot-id": 1186997951868383420,
+      "timestamp-ms": 1797016819016
+    },
+    {
+      "snapshot-id": 4395205893321931080,
+      "timestamp-ms": 1797016821212
+    },
+    {
+      "snapshot-id": 4107418313705541140,
+      "timestamp-ms": 1797016823167
+    },
+    {
+      "snapshot-id": 2188941699342498685,
+      "timestamp-ms": 1797016828517
+    },
+    {
+      "snapshot-id": 4632704208572275722,
+      "timestamp-ms": 1797016841731
+    },
+    {
+      "snapshot-id": 2102920948029803245,
+      "timestamp-ms": 1797016843926
+    },
+    {
+      "snapshot-id": 6970334234842598227,
+      "timestamp-ms": 1797016846025
+    },
+    {
+      "snapshot-id": 7563331799852866242,
+      "timestamp-ms": 1797016862428
+    },
+    {
+      "snapshot-id": 6557334093126924457,
+      "timestamp-ms": 1797016864625
+    },
+    {
+      "snapshot-id": 3659255579325218815,
+      "timestamp-ms": 1797016868637
+    },
+    {
+      "snapshot-id": 4916731693558856338,
+      "timestamp-ms": 1797016883089
+    },
+    {
+      "snapshot-id": 2454796348998191960,
+      "timestamp-ms": 1797016885275
+    },
+    {
+      "snapshot-id": 9016980721128203680,
+      "timestamp-ms": 1797016900969
+    },
+    {
+      "snapshot-id": 6482069656761485451,
+      "timestamp-ms": 1797016903241
+    },
+    {
+      "snapshot-id": 5343052192044469447,
+      "timestamp-ms": 1797016905362
+    },
+    {
+      "snapshot-id": 5563082315968943158,
+      "timestamp-ms": 1797016917619
+    },
+    {
+      "snapshot-id": 1541993846022318530,
+      "timestamp-ms": 1797016924891
+    },
+    {
+      "snapshot-id": 2067086759156319297,
+      "timestamp-ms": 1797016927239
+    },
+    {
+      "snapshot-id": 8824292003913261173,
+      "timestamp-ms": 1797016941646
+    },
+    {
+      "snapshot-id": 1999416783402847219,
+      "timestamp-ms": 1797016943876
+    },
+    {
+      "snapshot-id": 5890602923902383866,
+      "timestamp-ms": 1797016945963
+    },
+    {
+      "snapshot-id": 2100764249302103063,
+      "timestamp-ms": 1797016960230
+    },
+    {
+      "snapshot-id": 4363432498371266000,
+      "timestamp-ms": 1797016962480
+    },
+    {
+      "snapshot-id": 1633326651908163715,
+      "timestamp-ms": 1797016964710
+    },
+    {
+      "snapshot-id": 8065842026517249002,
+      "timestamp-ms": 1797016968429
+    },
+    {
+      "snapshot-id": 2985557003023381522,
+      "timestamp-ms": 1797016981647
+    },
+    {
+      "snapshot-id": 6665352583465250081,
+      "timestamp-ms": 1797016984043
+    },
+    {
+      "snapshot-id": 1615891690773177546,
+      "timestamp-ms": 1797016986113
+    },
+    {
+      "snapshot-id": 2447001276585077677,
+      "timestamp-ms": 1797016994045
+    },
+    {
+      "snapshot-id": 2103813421258592774,
+      "timestamp-ms": 1797017003128
+    },
+    {
+      "snapshot-id": 529536408659435062,
+      "timestamp-ms": 1797017013648
+    },
+    {
+      "snapshot-id": 184649787066315519,
+      "timestamp-ms": 1797017020822
+    },
+    {
+      "snapshot-id": 3396609525447982834,
+      "timestamp-ms": 1797017023045
+    },
+    {
+      "snapshot-id": 3514421177291755083,
+      "timestamp-ms": 1797017025216
+    },
+    {
+      "snapshot-id": 6127939773969051777,
+      "timestamp-ms": 1797017031304
+    },
+    {
+      "snapshot-id": 67303221116109134,
+      "timestamp-ms": 1797017038296
+    },
+    {
+      "snapshot-id": 2649231038151256783,
+      "timestamp-ms": 1797017040379
+    },
+    {
+      "snapshot-id": 6112389900546340840,
+      "timestamp-ms": 1797017048065
+    },
+    {
+      "snapshot-id": 3157184185615170868,
+      "timestamp-ms": 1797017060342
+    },
+    {
+      "snapshot-id": 8807891856161843088,
+      "timestamp-ms": 1797017062668
+    },
+    {
+      "snapshot-id": 297102918062854357,
+      "timestamp-ms": 1797017064744
+    },
+    {
+      "snapshot-id": 869780567634170868,
+      "timestamp-ms": 1797017080774
+    },
+    {
+      "snapshot-id": 3357963733128029965,
+      "timestamp-ms": 1797017083125
+    },
+    {
+      "snapshot-id": 405799919791739623,
+      "timestamp-ms": 1797017085361
+    },
+    {
+      "snapshot-id": 4792925698720278408,
+      "timestamp-ms": 1797017100296
+    },
+    {
+      "snapshot-id": 3381877597151351940,
+      "timestamp-ms": 1797017102602
+    },
+    {
+      "snapshot-id": 2598839964544910230,
+      "timestamp-ms": 1797017110707
+    },
+    {
+      "snapshot-id": 8586556718377828277,
+      "timestamp-ms": 1797017118453
+    }
+  ],
+  "metadata-log": [
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00039-b81b4cbb-ebed-4934-adf1-8c5bfb23d310.metadata.json",
+      "timestamp-ms": 1797016355646
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00040-cd96f749-2a37-4827-a00d-be332d057807.metadata.json",
+      "timestamp-ms": 1797016368947
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00041-65f72f8d-fb89-4c16-ba92-bd1cab6e3ca8.metadata.json",
+      "timestamp-ms": 1797016370965
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00042-aba433d8-0259-4698-a30b-a6a914881e7c.metadata.json",
+      "timestamp-ms": 1797016377509
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00043-e0a2762e-bfaa-4aac-9376-3114ab78c543.metadata.json",
+      "timestamp-ms": 1797016383139
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00044-fffb544a-f75f-4a92-b500-b6f1164f0b09.metadata.json",
+      "timestamp-ms": 1797016385210
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00045-c4b73acf-a1af-422b-8dd0-445a28d31d64.metadata.json",
+      "timestamp-ms": 1797016387152
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00046-7bdd47d9-17d8-4042-96fd-8d17088b0498.metadata.json",
+      "timestamp-ms": 1797016399942
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00047-0c5c14fe-5d42-4e6b-9b6a-6be23ebef23d.metadata.json",
+      "timestamp-ms": 1797016402155
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00048-7058382c-18f4-4ae3-8fb2-314079c5c167.metadata.json",
+      "timestamp-ms": 1797016406004
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00049-85fa2462-e50a-4c10-905f-1fc6a46e2aa0.metadata.json",
+      "timestamp-ms": 1797016420213
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00050-93c445dd-eac7-454b-861e-f0d5c9a60044.metadata.json",
+      "timestamp-ms": 1797016422385
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00051-cc49c551-75fd-440f-b6e4-c5e64d8df9e7.metadata.json",
+      "timestamp-ms": 1797016442219
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00052-3fac3dc4-7bfd-4637-afe0-3ba5da10ac57.metadata.json",
+      "timestamp-ms": 1797016444441
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00053-cc6d2e0b-aeaa-4b7a-98d6-834a9d053c19.metadata.json",
+      "timestamp-ms": 1797016450467
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00054-7a8dcc6c-6665-40f6-b898-f0d357556a0d.metadata.json",
+      "timestamp-ms": 1797016457656
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00055-45b08f98-9d1b-4904-9db8-4e94f9efa079.metadata.json",
+      "timestamp-ms": 1797016459789
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00056-6a06d397-087c-421c-9b37-17c36465f33e.metadata.json",
+      "timestamp-ms": 1797016461922
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00057-3f6996c8-85e0-4289-94e9-ed2391b93a66.metadata.json",
+      "timestamp-ms": 1797016478657
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00058-831e7a2f-65e3-4d0c-8f12-e4a38aab4656.metadata.json",
+      "timestamp-ms": 1797016480951
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00059-256fd025-f070-44f7-9adb-aa03b85e1165.metadata.json",
+      "timestamp-ms": 1797016499201
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00060-bd5f0160-7a00-40ab-bab5-7c135fa7e1e9.metadata.json",
+      "timestamp-ms": 1797016501264
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00061-552e39cb-aa74-4bb9-9de3-359149734ede.metadata.json",
+      "timestamp-ms": 1797016504302
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00062-58c22831-7043-4461-ac59-9087d7266f99.metadata.json",
+      "timestamp-ms": 1797016524587
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00063-4e01c3cc-7e91-47e0-9abc-dd1264dcfa48.metadata.json",
+      "timestamp-ms": 1797016526679
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00064-ac8a2aae-fc9a-48ec-a4c6-f381c3780d9d.metadata.json",
+      "timestamp-ms": 1797016532337
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00065-eab302fd-07e8-4045-a969-9ce7c6f0aec3.metadata.json",
+      "timestamp-ms": 1797016544656
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00066-df48b2e9-b313-4f4d-b4d9-e33b30ff2285.metadata.json",
+      "timestamp-ms": 1797016546747
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00067-da16612b-51a3-4f07-8306-30fe7a09b763.metadata.json",
+      "timestamp-ms": 1797016553141
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00068-7c483608-29ef-454c-8f78-d3107118cab6.metadata.json",
+      "timestamp-ms": 1797016561097
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00069-6e70f5c2-8348-44ca-9e5d-e1b6fe0006e0.metadata.json",
+      "timestamp-ms": 1797016563129
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00070-14e5aa09-a081-4769-ba1c-f3d46961be96.metadata.json",
+      "timestamp-ms": 1797016569471
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00071-9bd54afc-c88f-44e9-9aba-7ed2b3054549.metadata.json",
+      "timestamp-ms": 1797016693536
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00072-1f433098-c6ef-41ee-9736-512abf89e3c9.metadata.json",
+      "timestamp-ms": 1797016695548
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00073-88e7d257-f047-4dba-b632-5596c3fadd41.metadata.json",
+      "timestamp-ms": 1797016697648
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00074-4b3c78d2-02cf-4388-a716-ade777a280c8.metadata.json",
+      "timestamp-ms": 1797016703935
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00075-d6dfed40-4488-4646-b235-aff28a08c4f9.metadata.json",
+      "timestamp-ms": 1797016718039
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00076-6d37f1e8-f63d-43dd-8a3d-18aa1e519858.metadata.json",
+      "timestamp-ms": 1797016723150
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00077-798c95bb-1160-4628-b862-fae1a7c11aa4.metadata.json",
+      "timestamp-ms": 1797016725233
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00078-93ecc975-1667-42d2-9af9-d3c989a578c3.metadata.json",
+      "timestamp-ms": 1797016727275
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00079-d57434c0-96af-41e4-8abc-5f7298e7ba55.metadata.json",
+      "timestamp-ms": 1797016735617
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00080-5ba7f1eb-1d57-4f13-8a4c-0671a01e8000.metadata.json",
+      "timestamp-ms": 1797016742758
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00081-a050f751-dea3-4692-a99b-d6ce229b1fbc.metadata.json",
+      "timestamp-ms": 1797016744927
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00082-ff7b1dc3-16c2-4bf2-a3d3-683b0fc5ba4d.metadata.json",
+      "timestamp-ms": 1797016749346
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00083-7a85203d-69d5-4873-a1fd-1f2f2dc7cd28.metadata.json",
+      "timestamp-ms": 1797016759779
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00084-37d93202-7e14-47ca-b118-068473e68e51.metadata.json",
+      "timestamp-ms": 1797016762073
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00085-83575d76-f50b-4f8c-b4c1-410fd479cda4.metadata.json",
+      "timestamp-ms": 1797016766601
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00086-95a50773-2cb6-4fa9-a633-6a80d1d06065.metadata.json",
+      "timestamp-ms": 1797016777136
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00087-594834db-9c49-472f-a26c-c51c7df1a99c.metadata.json",
+      "timestamp-ms": 1797016779308
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00088-d941b0da-8e91-4eae-a9e1-7075e8c164fe.metadata.json",
+      "timestamp-ms": 1797016781248
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00089-3a262927-33fe-416a-8cf2-1ba7f82bacb2.metadata.json",
+      "timestamp-ms": 1797016796911
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00090-38ffb420-4fd1-4c6a-a94d-520a3f28b2e7.metadata.json",
+      "timestamp-ms": 1797016798985
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00091-c5700898-0fb8-472a-b015-21169bc9a050.metadata.json",
+      "timestamp-ms": 1797016811545
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00092-01eef222-e7f5-4541-8667-acf09768bcd7.metadata.json",
+      "timestamp-ms": 1797016819016
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00093-8386cf92-a0b4-48bb-bb80-f49975f38753.metadata.json",
+      "timestamp-ms": 1797016821212
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00094-9b4afeae-78bf-4be8-84b7-cb95842da90a.metadata.json",
+      "timestamp-ms": 1797016823167
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00095-7af71b3d-e80f-435c-a6ac-d5463460f702.metadata.json",
+      "timestamp-ms": 1797016828517
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00096-7102d671-107e-477f-b492-fc242e051e79.metadata.json",
+      "timestamp-ms": 1797016841731
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00097-a2fa4963-bf6e-42a2-9eac-1804d35638ce.metadata.json",
+      "timestamp-ms": 1797016843926
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00098-313e2c20-535e-4857-8a0e-edbeef4bd094.metadata.json",
+      "timestamp-ms": 1797016846025
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00099-bf1035d3-22b8-4fe6-997c-8a6faeba4080.metadata.json",
+      "timestamp-ms": 1797016862428
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00100-6a4c6ccf-dfb5-452a-8a50-28bab609228c.metadata.json",
+      "timestamp-ms": 1797016864625
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00101-986db097-8910-4b6f-9e77-165a615da8dc.metadata.json",
+      "timestamp-ms": 1797016868637
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00102-1384bae2-da10-49e8-8e58-5d1c2ca6d278.metadata.json",
+      "timestamp-ms": 1797016883089
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00103-5fc84c9e-356a-44fc-8e5c-8dadae86ba03.metadata.json",
+      "timestamp-ms": 1797016885275
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00104-6075b316-af1c-4749-a05f-f9c4f0b333be.metadata.json",
+      "timestamp-ms": 1797016900969
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00105-eda5e20f-c05c-41d5-a66a-a11093390158.metadata.json",
+      "timestamp-ms": 1797016903241
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00106-b5f4aad1-7c50-4e54-827c-207c14c5925e.metadata.json",
+      "timestamp-ms": 1797016905362
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00107-6dbb7bc8-9fbc-4370-99b8-3bf5fc559bd0.metadata.json",
+      "timestamp-ms": 1797016917619
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00108-cdf54bd3-123b-4211-8cbf-7955c41cc26f.metadata.json",
+      "timestamp-ms": 1797016924891
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00109-33e38eb0-c51a-4193-840e-e6dd49cdb6d2.metadata.json",
+      "timestamp-ms": 1797016927239
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00110-994eb5f3-69f4-4408-a756-eb5094ee113c.metadata.json",
+      "timestamp-ms": 1797016941646
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00111-327133c9-9ea8-4acb-bf15-c067a2048083.metadata.json",
+      "timestamp-ms": 1797016943876
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00112-83dfc82f-eade-4dce-80c4-777b1e9e3abe.metadata.json",
+      "timestamp-ms": 1797016945963
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00113-c63eeb0e-1c5b-4394-83a6-a1e907c859de.metadata.json",
+      "timestamp-ms": 1797016960230
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00114-551f644e-55ab-4c2c-87b1-f30d6b53c6cb.metadata.json",
+      "timestamp-ms": 1797016962480
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00115-736b7fd4-8c28-41b7-8640-4cde483121e9.metadata.json",
+      "timestamp-ms": 1797016964710
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00116-5fe6304c-a29e-46d9-bd18-d24514e4980b.metadata.json",
+      "timestamp-ms": 1797016968429
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00117-f18dcff9-d78a-486c-a612-9b8064bc2864.metadata.json",
+      "timestamp-ms": 1797016981647
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00118-8f2a16a5-6376-477a-b8b3-b4afb3a490b9.metadata.json",
+      "timestamp-ms": 1797016984043
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00119-a66471af-69b0-4418-8f68-0d8d15274e35.metadata.json",
+      "timestamp-ms": 1797016986113
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00120-d985eb81-2d46-418b-b082-d010c2e68d96.metadata.json",
+      "timestamp-ms": 1797016994045
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00121-dcb5b85f-f1c3-4c2b-a4c8-9df3cfbe979a.metadata.json",
+      "timestamp-ms": 1797017003128
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00122-62c8a7d6-9323-41b3-a7d2-c4f639521a7a.metadata.json",
+      "timestamp-ms": 1797017013648
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00123-8eea7c44-ffa4-40ae-b198-984101f8da31.metadata.json",
+      "timestamp-ms": 1797017020822
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00124-0e0a96c6-cfc8-4862-9034-649a4bd289cd.metadata.json",
+      "timestamp-ms": 1797017023045
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00125-ae9a3ca7-dede-480a-bf79-0386a9bd1085.metadata.json",
+      "timestamp-ms": 1797017025216
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00126-73a51e23-bc4a-427e-9fe4-c6a9bbc1983f.metadata.json",
+      "timestamp-ms": 1797017031304
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00127-9bbe5b30-a4cc-415d-829a-5f2c2b7369ee.metadata.json",
+      "timestamp-ms": 1797017038296
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00128-f22d15c6-1be7-497d-9c92-a39989536835.metadata.json",
+      "timestamp-ms": 1797017040379
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00129-32000f0b-8bd2-4703-afdf-51e25291076c.metadata.json",
+      "timestamp-ms": 1797017048065
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00130-8dbfea8d-16fa-4c93-8a79-228b6ce2ef43.metadata.json",
+      "timestamp-ms": 1797017060342
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00131-c4e2d245-c9fe-44aa-ae61-ba4340a4a54c.metadata.json",
+      "timestamp-ms": 1797017062668
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00132-719edf99-2dc0-42a3-a6d5-2320457e8c21.metadata.json",
+      "timestamp-ms": 1797017064744
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00133-df5d05d7-2df0-4d2e-a0e0-279a48955bc8.metadata.json",
+      "timestamp-ms": 1797017080774
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00134-37b50ffe-37f7-4292-b439-1de0c3af7469.metadata.json",
+      "timestamp-ms": 1797017083125
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00135-c1f4b003-6f9c-4359-8c39-493b5e756600.metadata.json",
+      "timestamp-ms": 1797017085361
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00136-0fd0135b-6c1c-4a74-a31d-c57d9a3fe9f9.metadata.json",
+      "timestamp-ms": 1797017100296
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00137-7059be72-3829-4fa3-ad49-5a8fddc08ac6.metadata.json",
+      "timestamp-ms": 1797017102602
+    },
+    {
+      "metadata-file": "s3://hw6-lakehouse/warehouse/hw7/answers/metadata/00138-cd739643-a6a5-47e5-832c-85148ed15010.metadata.json",
+      "timestamp-ms": 1797017110707
+    }
+  ],
+  "sort-orders": [
+    {
+      "order-id": 0,
+      "fields": []
+    }
+  ],
+  "default-sort-order-id": 0,
+  "refs": {
+    "main": {
+      "snapshot-id": 8586556718377828277,
+      "type": "branch"
+    }
+  },
+  "statistics": [],
+  "partition-statistics": [],
+  "format-version": 2,
+  "last-sequence-number": 139
+}

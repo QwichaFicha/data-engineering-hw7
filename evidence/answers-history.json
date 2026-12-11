@@ -1,0 +1,836 @@
+[
+  {
+    "made_current_at": "2026-12-11 19:08:37.352000",
+    "snapshot_id": 2437347072306024024,
+    "parent_id": null,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:08:39.343000",
+    "snapshot_id": 973717296560618543,
+    "parent_id": 2437347072306024024,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:08:41.623000",
+    "snapshot_id": 1027071441906309095,
+    "parent_id": 973717296560618543,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:08:53.886000",
+    "snapshot_id": 8346453997594188225,
+    "parent_id": 1027071441906309095,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:01.488000",
+    "snapshot_id": 7113223272764052843,
+    "parent_id": 8346453997594188225,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:03.641000",
+    "snapshot_id": 4026426714899964482,
+    "parent_id": 7113223272764052843,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:08.584000",
+    "snapshot_id": 7777328953573900000,
+    "parent_id": 4026426714899964482,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:21.784000",
+    "snapshot_id": 7096501882703999792,
+    "parent_id": 7777328953573900000,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:23.940000",
+    "snapshot_id": 7906706855854476623,
+    "parent_id": 7096501882703999792,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:25.884000",
+    "snapshot_id": 1527394744784748379,
+    "parent_id": 7906706855854476623,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:41.157000",
+    "snapshot_id": 3837499801624290959,
+    "parent_id": 1527394744784748379,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:09:43.278000",
+    "snapshot_id": 4594240311842039336,
+    "parent_id": 3837499801624290959,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:04.419000",
+    "snapshot_id": 4199483664852268726,
+    "parent_id": 4594240311842039336,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:06.515000",
+    "snapshot_id": 7187377569304337597,
+    "parent_id": 4199483664852268726,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:19.059000",
+    "snapshot_id": 6621066896436638978,
+    "parent_id": 7187377569304337597,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:27.144000",
+    "snapshot_id": 7299566661493481577,
+    "parent_id": 6621066896436638978,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:29.106000",
+    "snapshot_id": 8805458502749838247,
+    "parent_id": 7299566661493481577,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:31.044000",
+    "snapshot_id": 1139420976513485812,
+    "parent_id": 8805458502749838247,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:36.228000",
+    "snapshot_id": 1657060722183511935,
+    "parent_id": 1139420976513485812,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:49.368000",
+    "snapshot_id": 421750584718573121,
+    "parent_id": 1657060722183511935,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:51.291000",
+    "snapshot_id": 3885272287348889186,
+    "parent_id": 421750584718573121,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:53.542000",
+    "snapshot_id": 1902927177423993320,
+    "parent_id": 3885272287348889186,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:10:55.591000",
+    "snapshot_id": 4280050371908235202,
+    "parent_id": 1902927177423993320,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:13.855000",
+    "snapshot_id": 5403742241121138193,
+    "parent_id": 4280050371908235202,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:16.069000",
+    "snapshot_id": 3241767464233334535,
+    "parent_id": 5403742241121138193,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:24.722000",
+    "snapshot_id": 8599963337730644137,
+    "parent_id": 3241767464233334535,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:30.418000",
+    "snapshot_id": 6006555408524544191,
+    "parent_id": 8599963337730644137,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:32.366000",
+    "snapshot_id": 4635671109291234727,
+    "parent_id": 6006555408524544191,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:35.409000",
+    "snapshot_id": 6863296851021934793,
+    "parent_id": 4635671109291234727,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:42.259000",
+    "snapshot_id": 3741065494535213568,
+    "parent_id": 6863296851021934793,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:49.868000",
+    "snapshot_id": 6000231799450605306,
+    "parent_id": 3741065494535213568,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:11:51.974000",
+    "snapshot_id": 7360697282446370529,
+    "parent_id": 6000231799450605306,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:05.258000",
+    "snapshot_id": 2141393212383877408,
+    "parent_id": 7360697282446370529,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:07.289000",
+    "snapshot_id": 9072398377442064232,
+    "parent_id": 2141393212383877408,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:09.214000",
+    "snapshot_id": 8340691149534740384,
+    "parent_id": 9072398377442064232,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:22.287000",
+    "snapshot_id": 2507002720294597160,
+    "parent_id": 8340691149534740384,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:29.524000",
+    "snapshot_id": 355534231551918047,
+    "parent_id": 2507002720294597160,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:31.890000",
+    "snapshot_id": 7305700297484353773,
+    "parent_id": 355534231551918047,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:35.646000",
+    "snapshot_id": 1793131548183546751,
+    "parent_id": 7305700297484353773,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:48.947000",
+    "snapshot_id": 3238526367408434254,
+    "parent_id": 1793131548183546751,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:50.965000",
+    "snapshot_id": 4434454451058256421,
+    "parent_id": 3238526367408434254,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:12:57.509000",
+    "snapshot_id": 5808628260560054529,
+    "parent_id": 4434454451058256421,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:03.139000",
+    "snapshot_id": 1654806829083444355,
+    "parent_id": 5808628260560054529,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:05.210000",
+    "snapshot_id": 1984628351871241705,
+    "parent_id": 1654806829083444355,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:07.152000",
+    "snapshot_id": 6255347573378401802,
+    "parent_id": 1984628351871241705,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:19.942000",
+    "snapshot_id": 3642375696703178659,
+    "parent_id": 6255347573378401802,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:22.155000",
+    "snapshot_id": 7505327093734112119,
+    "parent_id": 3642375696703178659,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:26.004000",
+    "snapshot_id": 4711310142904473911,
+    "parent_id": 7505327093734112119,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:40.213000",
+    "snapshot_id": 6036945395152109254,
+    "parent_id": 4711310142904473911,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:13:42.385000",
+    "snapshot_id": 8749711009768224522,
+    "parent_id": 6036945395152109254,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:02.219000",
+    "snapshot_id": 6699090798431059058,
+    "parent_id": 8749711009768224522,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:04.441000",
+    "snapshot_id": 135539635884127382,
+    "parent_id": 6699090798431059058,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:10.467000",
+    "snapshot_id": 4411207921533656122,
+    "parent_id": 135539635884127382,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:17.656000",
+    "snapshot_id": 8553002990806266506,
+    "parent_id": 4411207921533656122,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:19.789000",
+    "snapshot_id": 7010383790780554519,
+    "parent_id": 8553002990806266506,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:21.922000",
+    "snapshot_id": 4910209000573997153,
+    "parent_id": 7010383790780554519,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:38.657000",
+    "snapshot_id": 8245282113879776396,
+    "parent_id": 4910209000573997153,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:40.951000",
+    "snapshot_id": 652987021440835863,
+    "parent_id": 8245282113879776396,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:14:59.201000",
+    "snapshot_id": 3514918018174693720,
+    "parent_id": 652987021440835863,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:01.264000",
+    "snapshot_id": 2644230744122920209,
+    "parent_id": 3514918018174693720,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:04.302000",
+    "snapshot_id": 7655532578810499680,
+    "parent_id": 2644230744122920209,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:24.587000",
+    "snapshot_id": 42073773594603881,
+    "parent_id": 7655532578810499680,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:26.679000",
+    "snapshot_id": 6177609542618947808,
+    "parent_id": 42073773594603881,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:32.337000",
+    "snapshot_id": 2787857534270977625,
+    "parent_id": 6177609542618947808,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:44.656000",
+    "snapshot_id": 5199035235662275830,
+    "parent_id": 2787857534270977625,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:46.747000",
+    "snapshot_id": 7442332008467580269,
+    "parent_id": 5199035235662275830,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:15:53.141000",
+    "snapshot_id": 7067179609318835555,
+    "parent_id": 7442332008467580269,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:16:01.097000",
+    "snapshot_id": 5797135148698610493,
+    "parent_id": 7067179609318835555,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:16:03.129000",
+    "snapshot_id": 278834987284430758,
+    "parent_id": 5797135148698610493,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:16:09.471000",
+    "snapshot_id": 2470905893460690129,
+    "parent_id": 278834987284430758,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:13.536000",
+    "snapshot_id": 9133930031950950945,
+    "parent_id": 2470905893460690129,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:15.548000",
+    "snapshot_id": 4749156176747824912,
+    "parent_id": 9133930031950950945,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:17.648000",
+    "snapshot_id": 6991718352780927797,
+    "parent_id": 4749156176747824912,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:23.935000",
+    "snapshot_id": 3735902282918315821,
+    "parent_id": 6991718352780927797,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:38.039000",
+    "snapshot_id": 5515554347552370807,
+    "parent_id": 3735902282918315821,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:43.150000",
+    "snapshot_id": 9119554979413835481,
+    "parent_id": 5515554347552370807,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:45.233000",
+    "snapshot_id": 5183369851672719221,
+    "parent_id": 9119554979413835481,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:47.275000",
+    "snapshot_id": 2075843415783512347,
+    "parent_id": 5183369851672719221,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:18:55.617000",
+    "snapshot_id": 8854583153447386913,
+    "parent_id": 2075843415783512347,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:02.758000",
+    "snapshot_id": 4536476579782798891,
+    "parent_id": 8854583153447386913,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:04.927000",
+    "snapshot_id": 6042684729456998930,
+    "parent_id": 4536476579782798891,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:09.346000",
+    "snapshot_id": 871533052288282462,
+    "parent_id": 6042684729456998930,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:19.779000",
+    "snapshot_id": 3476222408199644752,
+    "parent_id": 871533052288282462,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:22.073000",
+    "snapshot_id": 6719696410796958375,
+    "parent_id": 3476222408199644752,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:26.601000",
+    "snapshot_id": 450250709497482660,
+    "parent_id": 6719696410796958375,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:37.136000",
+    "snapshot_id": 2341583767958479648,
+    "parent_id": 450250709497482660,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:39.308000",
+    "snapshot_id": 4299598386678750966,
+    "parent_id": 2341583767958479648,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:41.248000",
+    "snapshot_id": 4660773713108930745,
+    "parent_id": 4299598386678750966,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:56.911000",
+    "snapshot_id": 1159712954873393709,
+    "parent_id": 4660773713108930745,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:19:58.985000",
+    "snapshot_id": 6246159321179535811,
+    "parent_id": 1159712954873393709,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:11.545000",
+    "snapshot_id": 6811487127686979223,
+    "parent_id": 6246159321179535811,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:19.016000",
+    "snapshot_id": 1186997951868383420,
+    "parent_id": 6811487127686979223,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:21.212000",
+    "snapshot_id": 4395205893321931080,
+    "parent_id": 1186997951868383420,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:23.167000",
+    "snapshot_id": 4107418313705541140,
+    "parent_id": 4395205893321931080,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:28.517000",
+    "snapshot_id": 2188941699342498685,
+    "parent_id": 4107418313705541140,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:41.731000",
+    "snapshot_id": 4632704208572275722,
+    "parent_id": 2188941699342498685,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:43.926000",
+    "snapshot_id": 2102920948029803245,
+    "parent_id": 4632704208572275722,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:20:46.025000",
+    "snapshot_id": 6970334234842598227,
+    "parent_id": 2102920948029803245,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:02.428000",
+    "snapshot_id": 7563331799852866242,
+    "parent_id": 6970334234842598227,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:04.625000",
+    "snapshot_id": 6557334093126924457,
+    "parent_id": 7563331799852866242,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:08.637000",
+    "snapshot_id": 3659255579325218815,
+    "parent_id": 6557334093126924457,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:23.089000",
+    "snapshot_id": 4916731693558856338,
+    "parent_id": 3659255579325218815,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:25.275000",
+    "snapshot_id": 2454796348998191960,
+    "parent_id": 4916731693558856338,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:40.969000",
+    "snapshot_id": 9016980721128203680,
+    "parent_id": 2454796348998191960,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:43.241000",
+    "snapshot_id": 6482069656761485451,
+    "parent_id": 9016980721128203680,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:45.362000",
+    "snapshot_id": 5343052192044469447,
+    "parent_id": 6482069656761485451,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:21:57.619000",
+    "snapshot_id": 5563082315968943158,
+    "parent_id": 5343052192044469447,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:04.891000",
+    "snapshot_id": 1541993846022318530,
+    "parent_id": 5563082315968943158,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:07.239000",
+    "snapshot_id": 2067086759156319297,
+    "parent_id": 1541993846022318530,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:21.646000",
+    "snapshot_id": 8824292003913261173,
+    "parent_id": 2067086759156319297,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:23.876000",
+    "snapshot_id": 1999416783402847219,
+    "parent_id": 8824292003913261173,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:25.963000",
+    "snapshot_id": 5890602923902383866,
+    "parent_id": 1999416783402847219,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:40.230000",
+    "snapshot_id": 2100764249302103063,
+    "parent_id": 5890602923902383866,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:42.480000",
+    "snapshot_id": 4363432498371266000,
+    "parent_id": 2100764249302103063,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:44.710000",
+    "snapshot_id": 1633326651908163715,
+    "parent_id": 4363432498371266000,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:22:48.429000",
+    "snapshot_id": 8065842026517249002,
+    "parent_id": 1633326651908163715,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:01.647000",
+    "snapshot_id": 2985557003023381522,
+    "parent_id": 8065842026517249002,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:04.043000",
+    "snapshot_id": 6665352583465250081,
+    "parent_id": 2985557003023381522,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:06.113000",
+    "snapshot_id": 1615891690773177546,
+    "parent_id": 6665352583465250081,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:14.045000",
+    "snapshot_id": 2447001276585077677,
+    "parent_id": 1615891690773177546,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:23.128000",
+    "snapshot_id": 2103813421258592774,
+    "parent_id": 2447001276585077677,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:33.648000",
+    "snapshot_id": 529536408659435062,
+    "parent_id": 2103813421258592774,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:40.822000",
+    "snapshot_id": 184649787066315519,
+    "parent_id": 529536408659435062,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:43.045000",
+    "snapshot_id": 3396609525447982834,
+    "parent_id": 184649787066315519,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:45.216000",
+    "snapshot_id": 3514421177291755083,
+    "parent_id": 3396609525447982834,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:51.304000",
+    "snapshot_id": 6127939773969051777,
+    "parent_id": 3514421177291755083,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:23:58.296000",
+    "snapshot_id": 67303221116109134,
+    "parent_id": 6127939773969051777,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:00.379000",
+    "snapshot_id": 2649231038151256783,
+    "parent_id": 67303221116109134,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:08.065000",
+    "snapshot_id": 6112389900546340840,
+    "parent_id": 2649231038151256783,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:20.342000",
+    "snapshot_id": 3157184185615170868,
+    "parent_id": 6112389900546340840,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:22.668000",
+    "snapshot_id": 8807891856161843088,
+    "parent_id": 3157184185615170868,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:24.744000",
+    "snapshot_id": 297102918062854357,
+    "parent_id": 8807891856161843088,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:40.774000",
+    "snapshot_id": 869780567634170868,
+    "parent_id": 297102918062854357,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:43.125000",
+    "snapshot_id": 3357963733128029965,
+    "parent_id": 869780567634170868,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:24:45.361000",
+    "snapshot_id": 405799919791739623,
+    "parent_id": 3357963733128029965,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:25:00.296000",
+    "snapshot_id": 4792925698720278408,
+    "parent_id": 405799919791739623,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:25:02.602000",
+    "snapshot_id": 3381877597151351940,
+    "parent_id": 4792925698720278408,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:25:10.707000",
+    "snapshot_id": 2598839964544910230,
+    "parent_id": 3381877597151351940,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-11 19:25:18.453000",
+    "snapshot_id": 8586556718377828277,
+    "parent_id": 2598839964544910230,
+    "is_current_ancestor": true
+  }
+]

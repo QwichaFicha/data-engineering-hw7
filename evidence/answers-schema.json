@@ -1,0 +1,37 @@
+{
+  "type": "struct",
+  "fields": [
+    {
+      "id": 1,
+      "name": "vacancy_id",
+      "type": "long",
+      "required": false
+    },
+    {
+      "id": 2,
+      "name": "grade",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 3,
+      "name": "work_format",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 4,
+      "name": "model",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 5,
+      "name": "answered_at",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "schema-id": 0,
+  "identifier-field-ids": []
+}

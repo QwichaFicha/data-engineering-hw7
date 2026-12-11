@@ -1,0 +1,1 @@
+{"event": "prepared", "at": "2026-12-11T18:51:41.607+00:00", "silver_rows": 6085, "unique_descriptions": 4365, "selected": 150, "min_chars": 430, "max_chars": 8193, "table": "hw7.answers", "catalog_path": "C:\\Users\\shuma\\PycharmProjects\\���������\\data-engineering-hw6\\catalog\\catalog.db"}

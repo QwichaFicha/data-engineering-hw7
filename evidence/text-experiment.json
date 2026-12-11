@@ -1,0 +1,28 @@
+{
+  "vacancies": 20,
+  "changed_answers": 2,
+  "whole_seconds": 20.786000000080094,
+  "chunks_seconds": 33.776999999943655,
+  "time_ratio": 1.624987972664943,
+  "chunk_chars": 2200,
+  "aggregation_priority": [
+    "гибрид",
+    "удалённо",
+    "офис",
+    "не указано"
+  ],
+  "decision": "Use chunks for work_format. Both changed descriptions explicitly offer hybrid work; whole-text inference missed it. Grade uses the whole description.",
+  "use_chunks": true,
+  "reviewed_disagreements": [
+    {
+      "vacancy_id": 106950276,
+      "expected_work_format": "гибрид",
+      "evidence": "Гибридный формат работы (возможность удаленной работы)."
+    },
+    {
+      "vacancy_id": 107079341,
+      "expected_work_format": "гибрид",
+      "evidence": "Свободный гибкий график и гибридный формат работы (полностью удаленный формат работы не поддерживаем)."
+    }
+  ]
+}

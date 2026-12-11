@@ -1,0 +1,7 @@
+pyiceberg[pyarrow,sql-sqlite]==0.10.0
+pyarrow==20.0.0
+boto3==1.42.97
+confluent-kafka==2.12.2
+jsonschema==4.25.1
+requests==2.32.5
+python-dotenv==1.2.1

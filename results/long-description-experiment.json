@@ -1,0 +1,1018 @@
+[
+  {
+    "vacancy_id": 106942016,
+    "name": "Программист на C++ (Калининград)",
+    "description_chars": 8193,
+    "whole": {
+      "label": "офис",
+      "seconds": 5.937999999965541,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 3220,
+        "total_tokens": 3227,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 4.842999999993481,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 2.687000000034459,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1116,
+            "total_tokens": 1123,
+            "prompt_tokens_details": {
+              "cached_tokens": 1111
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.6719999999622814,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1014,
+            "total_tokens": 1021,
+            "prompt_tokens_details": {
+              "cached_tokens": 374
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.75,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1114,
+            "total_tokens": 1121,
+            "prompt_tokens_details": {
+              "cached_tokens": 374
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.7339999999967404,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1113,
+            "total_tokens": 1120,
+            "prompt_tokens_details": {
+              "cached_tokens": 374
+            }
+          }
+        }
+      ],
+      "part_count": 4
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106784019,
+    "name": "Middle Разработчик C#",
+    "description_chars": 4522,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.7970000000204891,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1798,
+        "total_tokens": 1805,
+        "prompt_tokens_details": {
+          "cached_tokens": 1037
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 1.6880000000237487,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.7350000000442378,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1042,
+            "total_tokens": 1049,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.7189999999827705,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1053,
+            "total_tokens": 1060,
+            "prompt_tokens_details": {
+              "cached_tokens": 366
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.23399999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 445,
+            "total_tokens": 452,
+            "prompt_tokens_details": {
+              "cached_tokens": 366
+            }
+          }
+        }
+      ],
+      "part_count": 3
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107185025,
+    "name": "Инженер-программист АСУ (АСУТП,Python, Machine vision)/Automation Control Systems Software Developer",
+    "description_chars": 4207,
+    "whole": {
+      "label": "офис",
+      "seconds": 1.4540000000270084,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1824,
+        "total_tokens": 1831,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.8589999999967404,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1064,
+            "total_tokens": 1071,
+            "prompt_tokens_details": {
+              "cached_tokens": 1059
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.75,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1155,
+            "total_tokens": 1162,
+            "prompt_tokens_details": {
+              "cached_tokens": 390
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106971498,
+    "name": "Senior .NET Fullstack Developer",
+    "description_chars": 3881,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.6410000000032596,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1545,
+        "total_tokens": 1552,
+        "prompt_tokens_details": {
+          "cached_tokens": 1005
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 2.8119999999762513,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.7189999999827705,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1010,
+            "total_tokens": 1017,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 2.0929999999934807,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 907,
+            "total_tokens": 914,
+            "prompt_tokens_details": {
+              "cached_tokens": 367
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107278922,
+    "name": "Разработчик C# (Backend)",
+    "description_chars": 3636,
+    "whole": {
+      "label": "офис",
+      "seconds": 1.1880000000237487,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1546,
+        "total_tokens": 1553,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.625,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1078,
+            "total_tokens": 1085,
+            "prompt_tokens_details": {
+              "cached_tokens": 1073
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.5160000000032596,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 843,
+            "total_tokens": 850,
+            "prompt_tokens_details": {
+              "cached_tokens": 369
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 101514782,
+    "name": "Программист Python",
+    "description_chars": 3596,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.625,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1520,
+        "total_tokens": 1527,
+        "prompt_tokens_details": {
+          "cached_tokens": 988
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 1.2339999999967404,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.6400000000139698,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 993,
+            "total_tokens": 1000,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.5939999999827705,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 899,
+            "total_tokens": 906,
+            "prompt_tokens_details": {
+              "cached_tokens": 366
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106962845,
+    "name": "Software Developer .NET / Программист",
+    "description_chars": 3376,
+    "whole": {
+      "label": "офис",
+      "seconds": 1.047000000020489,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1436,
+        "total_tokens": 1443,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.6089999999967404,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 970,
+            "total_tokens": 977,
+            "prompt_tokens_details": {
+              "cached_tokens": 965
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.5,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 842,
+            "total_tokens": 849,
+            "prompt_tokens_details": {
+              "cached_tokens": 370
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 72862686,
+    "name": "Программист C#",
+    "description_chars": 3264,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.5320000000065193,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1406,
+        "total_tokens": 1413,
+        "prompt_tokens_details": {
+          "cached_tokens": 970
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 1.1559999999590218,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.6559999999590218,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 975,
+            "total_tokens": 982,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.5,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 802,
+            "total_tokens": 809,
+            "prompt_tokens_details": {
+              "cached_tokens": 367
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107203478,
+    "name": "Fullstack разработчик (команда урегулирования в автомобильном направлении)",
+    "description_chars": 3226,
+    "whole": {
+      "label": "офис",
+      "seconds": 1.047000000020489,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1395,
+        "total_tokens": 1402,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.5310000000172295,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1069,
+            "total_tokens": 1076,
+            "prompt_tokens_details": {
+              "cached_tokens": 1064
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.4220000000204891,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 713,
+            "total_tokens": 720,
+            "prompt_tokens_details": {
+              "cached_tokens": 382
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 95474938,
+    "name": "Разработчик .NET / C#",
+    "description_chars": 3215,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.7650000000139698,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1405,
+        "total_tokens": 1412,
+        "prompt_tokens_details": {
+          "cached_tokens": 737
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 1.2189999999827705,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.5,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 742,
+            "total_tokens": 749,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.7189999999827705,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1037,
+            "total_tokens": 1044,
+            "prompt_tokens_details": {
+              "cached_tokens": 369
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106537691,
+    "name": "Frontend - разработчик (Angular)",
+    "description_chars": 3181,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.9689999999827705,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1361,
+        "total_tokens": 1368,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.5310000000172295,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1049,
+            "total_tokens": 1056,
+            "prompt_tokens_details": {
+              "cached_tokens": 1044
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.4220000000204891,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 686,
+            "total_tokens": 693,
+            "prompt_tokens_details": {
+              "cached_tokens": 369
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106872553,
+    "name": ".NET Developer",
+    "description_chars": 3047,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.4380000000237487,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1346,
+        "total_tokens": 1353,
+        "prompt_tokens_details": {
+          "cached_tokens": 1046
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 1.1559999999590218,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.7349999999860302,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1051,
+            "total_tokens": 1058,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.42099999997299165,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 664,
+            "total_tokens": 671,
+            "prompt_tokens_details": {
+              "cached_tokens": 363
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106950276,
+    "name": "Front-end разработчик / Full Stack Developer (Middle Level)",
+    "description_chars": 2995,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.9529999999795109,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1273,
+        "total_tokens": 1280,
+        "prompt_tokens_details": {
+          "cached_tokens": 355
+        }
+      }
+    },
+    "chunks": {
+      "label": "гибрид",
+      "seconds": 0.45300000003771856,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1031,
+            "total_tokens": 1038,
+            "prompt_tokens_details": {
+              "cached_tokens": 1026
+            }
+          }
+        },
+        {
+          "label": "гибрид",
+          "seconds": 0.3440000000409782,
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 621,
+            "total_tokens": 629,
+            "prompt_tokens_details": {
+              "cached_tokens": 373
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107079341,
+    "name": ".NET разработчик (IT компания)",
+    "description_chars": 2954,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.34399999998277053,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1310,
+        "total_tokens": 1317,
+        "prompt_tokens_details": {
+          "cached_tokens": 1054
+        }
+      }
+    },
+    "chunks": {
+      "label": "гибрид",
+      "seconds": 1.077999999979511,
+      "parts": [
+        {
+          "label": "гибрид",
+          "seconds": 0.7339999999967404,
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 1059,
+            "total_tokens": 1067,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "гибрид",
+          "seconds": 0.34399999998277053,
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 624,
+            "total_tokens": 632,
+            "prompt_tokens_details": {
+              "cached_tokens": 368
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107008177,
+    "name": "Senior Full-Stack Developer C# / Ведущий разработчик",
+    "description_chars": 2919,
+    "whole": {
+      "label": "гибрид",
+      "seconds": 0.9839999999967404,
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 1319,
+        "total_tokens": 1327,
+        "prompt_tokens_details": {
+          "cached_tokens": 355
+        }
+      }
+    },
+    "chunks": {
+      "label": "гибрид",
+      "seconds": 0.5780000000377186,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 960,
+            "total_tokens": 967,
+            "prompt_tokens_details": {
+              "cached_tokens": 955
+            }
+          }
+        },
+        {
+          "label": "гибрид",
+          "seconds": 0.4690000000409782,
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 741,
+            "total_tokens": 749,
+            "prompt_tokens_details": {
+              "cached_tokens": 376
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107132798,
+    "name": "TeamLead команды разработки (Backend Developer .NET Core)",
+    "description_chars": 2900,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.3440000000409782,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1304,
+        "total_tokens": 1311,
+        "prompt_tokens_details": {
+          "cached_tokens": 1049
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 1.0469999999622814,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.7349999999860302,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1054,
+            "total_tokens": 1061,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.3119999999762513,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 628,
+            "total_tokens": 635,
+            "prompt_tokens_details": {
+              "cached_tokens": 374
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107236747,
+    "name": "Frontend-разработчик",
+    "description_chars": 2784,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.9689999999827705,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1302,
+        "total_tokens": 1309,
+        "prompt_tokens_details": {
+          "cached_tokens": 355
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.5150000000139698,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.09299999999348074,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 990,
+            "total_tokens": 997,
+            "prompt_tokens_details": {
+              "cached_tokens": 985
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.4220000000204891,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 685,
+            "total_tokens": 692,
+            "prompt_tokens_details": {
+              "cached_tokens": 367
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106932184,
+    "name": "Программист, C#",
+    "description_chars": 2780,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.3279999999795109,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1210,
+        "total_tokens": 1217,
+        "prompt_tokens_details": {
+          "cached_tokens": 978
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.9529999999795109,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.6410000000032596,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 983,
+            "total_tokens": 990,
+            "prompt_tokens_details": {
+              "cached_tokens": 354
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.3119999999762513,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 599,
+            "total_tokens": 606,
+            "prompt_tokens_details": {
+              "cached_tokens": 367
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 104887267,
+    "name": "Middle Backend developer, C#",
+    "description_chars": 2780,
+    "whole": {
+      "label": "офис",
+      "seconds": 0.9540000000270084,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 1255,
+        "total_tokens": 1262,
+        "prompt_tokens_details": {
+          "cached_tokens": 355
+        }
+      }
+    },
+    "chunks": {
+      "label": "офис",
+      "seconds": 0.42099999997299165,
+      "parts": [
+        {
+          "label": "офис",
+          "seconds": 0.10899999999674037,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 1022,
+            "total_tokens": 1029,
+            "prompt_tokens_details": {
+              "cached_tokens": 1017
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 0.3119999999762513,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 605,
+            "total_tokens": 612,
+            "prompt_tokens_details": {
+              "cached_tokens": 366
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107202377,
+    "name": "Middle Unity Developer (Hyper Casual)",
+    "description_chars": 2775,
+    "whole": {
+      "label": "гибрид",
+      "seconds": 0.46899999998277053,
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 1297,
+        "total_tokens": 1305,
+        "prompt_tokens_details": {
+          "cached_tokens": 1007
+        }
+      }
+    },
+    "chunks": {
+      "label": "гибрид",
+      "seconds": 11.469000000040978,
+      "parts": [
+        {
+          "label": "гибрид",
+          "seconds": 7.485000000044238,
+          "usage": {
+            "completion_tokens": 8,
+            "prompt_tokens": 1012,
+            "total_tokens": 1020,
+            "prompt_tokens_details": {
+              "cached_tokens": 355
+            }
+          }
+        },
+        {
+          "label": "офис",
+          "seconds": 3.9839999999967404,
+          "usage": {
+            "completion_tokens": 7,
+            "prompt_tokens": 660,
+            "total_tokens": 667,
+            "prompt_tokens_details": {
+              "cached_tokens": 367
+            }
+          }
+        }
+      ],
+      "part_count": 2
+    },
+    "changed": false
+  }
+]

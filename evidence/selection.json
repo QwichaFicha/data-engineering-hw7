@@ -1,0 +1,18 @@
+{
+  "source_table": "hw6.silver",
+  "source_snapshot": 7613715942944887607,
+  "catalog_path": "C:\\Users\\shuma\\PycharmProjects\\ЛабыПитон\\data-engineering-hw6\\catalog\\catalog.db",
+  "silver_rows": 6085,
+  "unique_descriptions": 4365,
+  "selected": 150,
+  "order": "published_at DESC, vacancy_id DESC; then exact description dedup; then LIMIT 150",
+  "first": {
+    "vacancy_id": 107278922,
+    "published_at": "2024-09-14"
+  },
+  "last": {
+    "vacancy_id": 106906977,
+    "published_at": "2024-09-12"
+  },
+  "batch_sha256": "023b6e2fd86f4d167cc07b7293eb007b28dd6e76f455e244cbc516837c6edc39"
+}

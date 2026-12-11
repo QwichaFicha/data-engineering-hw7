@@ -1,0 +1,3 @@
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+hw7-iceberg-sink answers         0          300             300             0               hw7-iceberg-sink-68eb488e-a7df-49af-a125-f578ba52e771 /172.24.0.1     hw7-iceberg-sink

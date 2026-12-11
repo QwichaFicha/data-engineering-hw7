@@ -1,0 +1,12 @@
+{
+  "bytes": 1117320736,
+  "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "engine_tag": "b12977",
+  "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "engine_source": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-win-vulkan-x64.zip",
+  "engine_archive_sha256": "7eb25d19b6279242eadcd6bca45a1ffb2660b7de7fe074014ae6e2dc739c511f",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "backend": "Vulkan, NVIDIA GeForce GTX 1650 4 GiB"
+}

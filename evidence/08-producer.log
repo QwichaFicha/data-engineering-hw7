@@ -1,0 +1,2 @@
+{"event": "producer_complete", "at": "2026-12-11T19:08:34.488+00:00", "sent": 150}
+%4|1797016113.948|GETPID|hw7-producer#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker localhost:19092/1: Broker: Coordinator load in progress: retrying

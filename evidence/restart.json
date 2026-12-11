@@ -1,0 +1,16 @@
+{
+  "phase": "complete",
+  "stopped_utc": "2026-12-11T19:16:11.110+00:00",
+  "committed_next_offset": 75,
+  "log_end_offset": 150,
+  "lag": 75,
+  "decision_returncode": 1,
+  "planned_pause_seconds": 120,
+  "restarted_utc": "2026-12-11T19:18:11.041+00:00",
+  "offset_during_pause": 75,
+  "actual_pause_seconds": 122.23500000004424,
+  "first_offset_after_restart": 75,
+  "resumed_from_saved_offset": true,
+  "finished_utc": "2026-12-11T19:25:21.331+00:00",
+  "final_next_offset": 150
+}

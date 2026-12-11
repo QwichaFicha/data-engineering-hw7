@@ -1,0 +1,12 @@
+{
+  "sent": 150,
+  "elapsed_seconds_including_pause": 1008.7969999999623,
+  "pause_seconds": 122.23500000004424,
+  "active_seconds": 886.561999999918,
+  "average_vacancies_per_minute_including_pause": 8.921517411332841,
+  "average_vacancies_per_minute_excluding_pause": 10.151574283581782,
+  "maximum_kafka_lag": 150,
+  "final_kafka_lag": 0,
+  "final_iceberg_rows": 150,
+  "samples": 201
+}

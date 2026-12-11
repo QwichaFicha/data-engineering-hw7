@@ -1,0 +1,10 @@
+.env
+.idea/
+.venv/
+__pycache__/
+*.pyc
+models/
+run/
+report/*.aux
+report/*.log
+report/*.out

@@ -1,0 +1,19 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "pyiceberg": "0.10.0",
+    "pyarrow": "20.0.0",
+    "confluent-kafka": "2.12.2",
+    "boto3": "1.42.97",
+    "requests": "2.32.5",
+    "jsonschema": "4.25.1"
+  },
+  "kafka_image": "confluentinc/cp-kafka:7.6.1",
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "engine": "llama.cpp b12977 Vulkan",
+  "gpu": "NVIDIA GeForce GTX 1650, 4096 MiB",
+  "context_tokens": 8192,
+  "gpu_layers": 999,
+  "threads": 4,
+  "implicit_vulkan_layers_disabled_for_backend": true
+}

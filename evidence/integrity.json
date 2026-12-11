@@ -1,0 +1,50 @@
+{
+  "expected": 150,
+  "iceberg_rows": 150,
+  "unique_ids": 150,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "kafka_visible_answers": 150,
+  "kafka_matches_iceberg": true,
+  "export_columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "catalog_path": "C:\\Users\\shuma\\PycharmProjects\\ЛабыПитон\\data-engineering-hw6\\catalog\\catalog.db",
+  "table": "hw7.answers",
+  "snapshot_id": 8586556718377828277,
+  "shared_catalog_tables": [
+    [
+      "hw6",
+      "bronze"
+    ],
+    [
+      "hw6",
+      "gold"
+    ],
+    [
+      "hw6",
+      "silver"
+    ],
+    [
+      "hw7",
+      "answers"
+    ]
+  ],
+  "source_silver_snapshot": 7613715942944887607,
+  "grade_counts": {
+    "senior": 132,
+    "lead": 1,
+    "middle": 13,
+    "junior": 4
+  },
+  "work_format_counts": {
+    "офис": 129,
+    "гибрид": 19,
+    "удалённо": 2
+  }
+}
